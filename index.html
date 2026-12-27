@@ -2,117 +2,56 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
-    <meta name="theme-color" content="#7C9CBF">
+    <meta name="theme-color" content="#F6B21B">
 
-    <!-- Google Fonts - Friendly rounded font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preload" href="fonts/londrina-solid-900.woff2" as="font" type="font/woff2" crossorigin>
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://uvajed.github.io/math-adventure-kids/" />
-    <meta property="og:title" content="Math Adventure Kids - Fun Learning for Grades 1-13" />
-    <meta property="og:description" content="A complete math learning app for grades 1-13. From basic arithmetic to algebra, geometry, and trigonometry with 12 fun game modes!" />
+    <meta property="og:title" content="Math Adventure: maths practice for grades 1 to 13" />
+    <meta property="og:description" content="Twelve maths games in a cut-paper picture book, from first sums to trigonometry. In English, German and Albanian." />
     <meta property="og:image" content="https://uvajed.github.io/math-adventure-kids/og-preview.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Math Adventure Kids - Fun Learning for Grades 1-13" />
-    <meta name="twitter:description" content="A complete math learning app for grades 1-13. From basic arithmetic to algebra, geometry, and trigonometry with 12 fun game modes!" />
+    <meta name="twitter:title" content="Math Adventure: maths practice for grades 1 to 13" />
+    <meta name="twitter:description" content="Twelve maths games in a cut-paper picture book, from first sums to trigonometry. In English, German and Albanian." />
     <meta name="twitter:image" content="https://uvajed.github.io/math-adventure-kids/og-preview.jpg" />
 
-    <title>Math Adventure - Fun Learning for Kids!</title>
+    <title>Math Adventure</title>
     <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-    <!-- Modern Floating Decorations -->
-    <div class="floating-decorations">
-        <div class="float-orb orb-1"></div>
-        <div class="float-orb orb-2"></div>
-        <div class="float-orb orb-3"></div>
-        <div class="float-orb orb-4"></div>
-        <div class="float-orb orb-5"></div>
-        <div class="float-orb orb-6"></div>
-        <div class="float-ring ring-1"></div>
-        <div class="float-ring ring-2"></div>
-        <div class="geometric geo-1"></div>
-        <div class="geometric geo-2"></div>
-        <div class="sparkle-cluster cluster-1">
-            <span></span><span></span><span></span>
-        </div>
-        <div class="sparkle-cluster cluster-2">
-            <span></span><span></span><span></span>
-        </div>
-    </div>
+<body data-screen="login-screen">
+    <div id="scenery" aria-hidden="true"></div>
 
     <!-- Main Container -->
     <div class="container">
         <!-- Login/User Selection Screen -->
-        <div id="login-screen" class="screen active">
-            <div class="home-screen">
-                <!-- Animated Background -->
-                <div class="home-bg">
-                    <div class="bg-circle bg-circle-1"></div>
-                    <div class="bg-circle bg-circle-2"></div>
-                    <div class="bg-circle bg-circle-3"></div>
-                </div>
+        <div id="login-screen" class="screen wide active">
+            <div class="home-lang-toggle">
+                <button class="lang-btn" data-lang="sq" lang="sq">Shqip</button>
+                <button class="lang-btn" data-lang="en" lang="en">English</button>
+                <button class="lang-btn" data-lang="de" lang="de">Deutsch</button>
+            </div>
 
-                <!-- Language Toggle -->
-                <div class="home-lang-toggle">
-                    <button class="lang-btn" data-lang="sq">🇦🇱 SQ</button>
-                    <button class="lang-btn" data-lang="en">🇬🇧 EN</button>
-                    <button class="lang-btn" data-lang="de">🇩🇪 DE</button>
-                </div>
-
-                <!-- Logo & Branding -->
-                <div class="home-brand">
-                    <div class="logo-container">
-                        <div class="logo-ring"></div>
-                        <div class="logo-icon">🎯</div>
+            <h1 class="home-title" aria-label="Math Adventure"></h1>
+            <div class="meadow">
+                <div class="meadow-in">
+                    <h2 class="cover-heading" data-i18n="whoIsPlaying">Who's playing?</h2>
+                    <div class="crowd">
+                        <div id="user-profiles" class="user-profiles"></div>
+                        <button id="add-user-btn" class="player player-new">
+                            <span class="hole" data-art="plus" aria-hidden="true"></span>
+                            <span class="player-name" data-i18n="addNewPlayer">Add Player</span>
+                        </button>
                     </div>
-                    <h1 class="home-title">MathQuest</h1>
-                    <p class="home-tagline" data-i18n="funMathForKids">Fun Math for Kids!</p>
-                </div>
-
-                <!-- Main Card -->
-                <div class="home-card">
-                    <div class="card-top">
-                        <span class="card-emoji">👋</span>
-                        <span class="card-title" data-i18n="whoIsPlaying">Who's playing?</span>
-                    </div>
-
-                    <div id="user-profiles" class="user-profiles"></div>
-
-                    <button id="add-user-btn" class="btn-main">
-                        <span class="btn-plus">+</span>
-                        <span data-i18n="addNewPlayer">Add Player</span>
-                    </button>
-
-                    <button id="manage-users-btn" class="btn-link">
-                        ⚙️ <span data-i18n="managePlayers">Manage</span>
-                    </button>
-                </div>
-
-                <!-- Features Row -->
-                <div class="home-features">
-                    <div class="feature">
-                        <span class="feature-num">12</span>
-                        <span class="feature-label">Games</span>
-                    </div>
-                    <div class="feature">
-                        <span class="feature-num">🏆</span>
-                        <span class="feature-label">Prizes</span>
-                    </div>
-                    <div class="feature">
-                        <span class="feature-num">1-13</span>
-                        <span class="feature-label">Grades</span>
-                    </div>
+                    <button id="manage-users-btn" class="btn-link" data-i18n="managePlayers">Manage</button>
                 </div>
             </div>
         </div>
@@ -121,7 +60,7 @@
         <div id="register-screen" class="screen">
             <div class="welcome-content">
                 <div class="screen-header">
-                    <button class="back-btn" data-target="login-screen">← <span data-i18n="back">Back</span></button>
+                    <button class="back-btn" data-target="login-screen"><span class="arrow" aria-hidden="true">&#8592;</span> <span data-i18n="back">Back</span></button>
                 </div>
                 <h1 class="title" data-i18n="createProfile">Create Your Profile!</h1>
                 <p class="subtitle" data-i18n="letsGetSetup">Let's get you set up for learning!</p>
@@ -130,9 +69,9 @@
                     <div class="form-section">
                         <label class="form-label" data-i18n="selectLanguage">Choose your language:</label>
                         <select id="reg-language" class="form-select">
-                            <option value="sq">🇦🇱 Shqip</option>
-                            <option value="en">🇬🇧 English</option>
-                            <option value="de">🇩🇪 Deutsch</option>
+                            <option value="sq">Shqip</option>
+                            <option value="en">English</option>
+                            <option value="de">Deutsch</option>
                         </select>
                     </div>
 
@@ -173,7 +112,7 @@
                     </div>
 
                     <button id="register-btn" class="big-button">
-                        ✨ <span data-i18n="createProfileBtn">Create Profile</span> ✨
+                        <span data-i18n="createProfileBtn">Create Profile</span>
                     </button>
                 </div>
             </div>
@@ -183,7 +122,7 @@
         <div id="edit-screen" class="screen">
             <div class="welcome-content">
                 <div class="screen-header">
-                    <button class="back-btn" data-target="manage-screen">← <span data-i18n="back">Back</span></button>
+                    <button class="back-btn" data-target="manage-screen"><span class="arrow" aria-hidden="true">&#8592;</span> <span data-i18n="back">Back</span></button>
                 </div>
                 <h1 class="title" data-i18n="editProfile">Edit Profile</h1>
 
@@ -193,9 +132,9 @@
                     <div class="form-section">
                         <label class="form-label" data-i18n="selectLanguage">Choose your language:</label>
                         <select id="edit-language" class="form-select">
-                            <option value="sq">🇦🇱 Shqip</option>
-                            <option value="en">🇬🇧 English</option>
-                            <option value="de">🇩🇪 Deutsch</option>
+                            <option value="sq">Shqip</option>
+                            <option value="en">English</option>
+                            <option value="de">Deutsch</option>
                         </select>
                     </div>
 
@@ -231,7 +170,7 @@
                     </div>
 
                     <button id="save-edit-btn" class="big-button">
-                        💾 <span data-i18n="saveChanges">Save Changes</span>
+                        <span data-i18n="saveChanges">Save Changes</span>
                     </button>
                 </div>
             </div>
@@ -241,7 +180,7 @@
         <div id="manage-screen" class="screen">
             <div class="welcome-content">
                 <div class="screen-header">
-                    <button class="back-btn" data-target="login-screen">← <span data-i18n="back">Back</span></button>
+                    <button class="back-btn" data-target="login-screen"><span class="arrow" aria-hidden="true">&#8592;</span> <span data-i18n="back">Back</span></button>
                 </div>
                 <h1 class="title" data-i18n="managePlayersTitle">Manage Players</h1>
                 <p class="subtitle" data-i18n="editOrRemove">Edit or remove player profiles</p>
@@ -261,7 +200,7 @@
                         <h2 data-i18n="welcomeBack">Welcome back,</h2>
                         <h1 id="welcome-name" class="welcome-name"></h1>
                     </div>
-                    <button id="switch-user-btn" class="icon-btn" data-i18n-title="switchPlayer" title="Switch Player">👥</button>
+                    <button id="switch-user-btn" class="text-button" data-i18n-title="switchPlayer" title="Switch Player" data-i18n="switchPlayer">Switch Player</button>
                 </div>
 
                 <div class="user-stats-card">
@@ -286,23 +225,23 @@
                     </div>
                 </div>
 
-                <button id="start-btn" class="big-button pulse">
-                    🚀 <span data-i18n="startAdventure">Start Adventure!</span> 🚀
+                <button id="start-btn" class="big-button">
+                    <span data-i18n="startAdventure">Start Adventure!</span>
                 </button>
 
                 <button id="power-learn-btn" class="secondary-button power-learn-btn">
-                    🔢 <span data-i18n="learnPowers">Learn Powers</span>
+                    <span data-i18n="learnPowers">Learn Powers</span>
                 </button>
             </div>
         </div>
 
         <!-- Grade Selection Screen -->
-        <div id="grade-screen" class="screen">
+        <div id="grade-screen" class="screen wide">
             <div class="screen-header">
-                <button class="back-btn" data-target="welcome-screen">← <span data-i18n="back">Back</span></button>
+                <button class="back-btn" data-target="welcome-screen"><span class="arrow" aria-hidden="true">&#8592;</span> <span data-i18n="back">Back</span></button>
                 <span id="player-display" class="player-info"></span>
             </div>
-            <h1 class="title">📚 <span data-i18n="chooseLevel">Choose Your Level!</span> 📚</h1>
+            <h1 class="title"><span data-i18n="chooseLevel">Choose Your Level!</span></h1>
             <p class="subtitle" data-i18n="pickLevel">Pick the level you want to practice</p>
 
             <div id="grade-buttons" class="grade-buttons">
@@ -311,110 +250,105 @@
         </div>
 
         <!-- Game Mode Selection -->
-        <div id="mode-screen" class="screen">
+        <div id="mode-screen" class="screen wide">
             <div class="screen-header">
-                <button class="back-btn" data-target="grade-screen">← <span data-i18n="back">Back</span></button>
+                <button class="back-btn" data-target="grade-screen"><span class="arrow" aria-hidden="true">&#8592;</span> <span data-i18n="back">Back</span></button>
                 <span id="mode-player-display" class="player-info"></span>
             </div>
-            <h1 class="title">🎯 <span data-i18n="chooseGame">Choose Your Game!</span> 🎯</h1>
+            <h1 class="title"><span data-i18n="chooseGame">Choose Your Game!</span></h1>
 
             <div class="mode-buttons">
-                <button class="mode-btn" data-mode="fill-blank">
-                    <span class="mode-icon">🧩</span>
-                    <span class="mode-name" data-i18n="fillTheGap">Fill the Gap</span>
-                    <span class="mode-desc" data-i18n="fillTheGapDesc">Find the missing number!</span>
-                </button>
-                <button class="mode-btn" data-mode="quiz">
-                    <span class="mode-icon">❓</span>
-                    <span class="mode-name" data-i18n="quickQuiz">Quick Quiz</span>
-                    <span class="mode-desc" data-i18n="quickQuizDesc">Answer as fast as you can!</span>
-                </button>
-                <button class="mode-btn" data-mode="match">
-                    <span class="mode-icon">🎴</span>
-                    <span class="mode-name" data-i18n="matchGame">Match Game</span>
-                    <span class="mode-desc" data-i18n="matchGameDesc">Match problems with answers!</span>
-                </button>
-                <button class="mode-btn" data-mode="bubble">
-                    <span class="mode-icon">🫧</span>
-                    <span class="mode-name" data-i18n="bubblePop">Bubble Pop</span>
-                    <span class="mode-desc" data-i18n="bubblePopDesc">Pop the right answer!</span>
-                </button>
-                <button class="mode-btn" data-mode="speed">
-                    <span class="mode-icon">⚡</span>
-                    <span class="mode-name" data-i18n="speedChallenge">Speed Challenge</span>
-                    <span class="mode-desc" data-i18n="speedChallengeDesc">How many can you solve?</span>
-                </button>
-                <button class="mode-btn" data-mode="memory">
-                    <span class="mode-icon">🧠</span>
-                    <span class="mode-name" data-i18n="memoryMatch">Memory Match</span>
-                    <span class="mode-desc" data-i18n="memoryMatchDesc">Find matching pairs!</span>
-                </button>
-                <button class="mode-btn" data-mode="order">
-                    <span class="mode-icon">🔢</span>
-                    <span class="mode-name" data-i18n="numberOrder">Number Order</span>
-                    <span class="mode-desc" data-i18n="numberOrderDesc">Sort the numbers!</span>
-                </button>
-                <button class="mode-btn" data-mode="truefalse">
-                    <span class="mode-icon">✅</span>
-                    <span class="mode-name" data-i18n="trueFalse">True or False</span>
-                    <span class="mode-desc" data-i18n="trueFalseDesc">Is the equation correct?</span>
-                </button>
-                <!-- New Advanced Game Modes -->
-                <button class="mode-btn" data-mode="timed">
-                    <span class="mode-icon">⏱️</span>
-                    <span class="mode-name" data-i18n="timedChallenge">Timed Challenge</span>
-                    <span class="mode-desc" data-i18n="timedChallengeDesc">Beat the clock!</span>
-                </button>
-                <button class="mode-btn" data-mode="word">
-                    <span class="mode-icon">📖</span>
-                    <span class="mode-name" data-i18n="wordProblems">Word Problems</span>
-                    <span class="mode-desc" data-i18n="wordProblemsDesc">Real-world math!</span>
-                </button>
-                <button class="mode-btn" data-mode="equation">
-                    <span class="mode-icon">🔤</span>
-                    <span class="mode-name" data-i18n="equationSolver">Equation Solver</span>
-                    <span class="mode-desc" data-i18n="equationSolverDesc">Solve for X!</span>
-                </button>
-                <button class="mode-btn" data-mode="geometryGame">
-                    <span class="mode-icon">📐</span>
-                    <span class="mode-name" data-i18n="geometryGames">Geometry</span>
-                    <span class="mode-desc" data-i18n="geometryGamesDesc">Shapes & angles!</span>
-                </button>
+                <div class="land land-sky">
+                    <button class="mode-btn" data-mode="bubble">
+                        <span class="place" data-art="bubble" aria-hidden="true"></span>
+                        <span class="mode-name" data-i18n="bubblePop">Bubble Pop</span>
+                        <span class="mode-desc" data-i18n="bubblePopDesc">Pop the right answer!</span>
+                    </button>
+                    <button class="mode-btn" data-mode="speed">
+                        <span class="place" data-art="speed" aria-hidden="true"></span>
+                        <span class="mode-name" data-i18n="speedChallenge">Speed Challenge</span>
+                        <span class="mode-desc" data-i18n="speedChallengeDesc">How many can you solve?</span>
+                    </button>
+                    <button class="mode-btn" data-mode="timed">
+                        <span class="place" data-art="timed" aria-hidden="true"></span>
+                        <span class="mode-name" data-i18n="timedChallenge">Timed Challenge</span>
+                        <span class="mode-desc" data-i18n="timedChallengeDesc">Beat the clock!</span>
+                    </button>
+                </div>
+                <div class="land land-peaks">
+                    <button class="mode-btn" data-mode="quiz">
+                        <span class="place" data-art="quiz" aria-hidden="true"></span>
+                        <span class="mode-name" data-i18n="quickQuiz">Quick Quiz</span>
+                        <span class="mode-desc" data-i18n="quickQuizDesc">Answer as fast as you can!</span>
+                    </button>
+                    <button class="mode-btn" data-mode="equation">
+                        <span class="place" data-art="equation" aria-hidden="true"></span>
+                        <span class="mode-name" data-i18n="equationSolver">Equation Solver</span>
+                        <span class="mode-desc" data-i18n="equationSolverDesc">Solve for X!</span>
+                    </button>
+                    <button class="mode-btn" data-mode="geometryGame">
+                        <span class="place" data-art="geometryGame" aria-hidden="true"></span>
+                        <span class="mode-name" data-i18n="geometryGames">Geometry</span>
+                        <span class="mode-desc" data-i18n="geometryGamesDesc">Shapes & angles!</span>
+                    </button>
+                </div>
+                <div class="land land-field">
+                    <button class="mode-btn" data-mode="fill-blank">
+                        <span class="place" data-art="fill-blank" aria-hidden="true"></span>
+                        <span class="mode-name" data-i18n="fillTheGap">Fill the Gap</span>
+                        <span class="mode-desc" data-i18n="fillTheGapDesc">Find the missing number!</span>
+                    </button>
+                    <button class="mode-btn" data-mode="order">
+                        <span class="place" data-art="order" aria-hidden="true"></span>
+                        <span class="mode-name" data-i18n="numberOrder">Number Order</span>
+                        <span class="mode-desc" data-i18n="numberOrderDesc">Sort the numbers!</span>
+                    </button>
+                    <button class="mode-btn" data-mode="word">
+                        <span class="place" data-art="word" aria-hidden="true"></span>
+                        <span class="mode-name" data-i18n="wordProblems">Word Problems</span>
+                        <span class="mode-desc" data-i18n="wordProblemsDesc">Real-world math!</span>
+                    </button>
+                </div>
+                <div class="land land-sea">
+                    <button class="mode-btn" data-mode="match">
+                        <span class="place" data-art="match" aria-hidden="true"></span>
+                        <span class="mode-name" data-i18n="matchGame">Match Game</span>
+                        <span class="mode-desc" data-i18n="matchGameDesc">Match problems with answers!</span>
+                    </button>
+                    <button class="mode-btn" data-mode="memory">
+                        <span class="place" data-art="memory" aria-hidden="true"></span>
+                        <span class="mode-name" data-i18n="memoryMatch">Memory Match</span>
+                        <span class="mode-desc" data-i18n="memoryMatchDesc">Find matching pairs!</span>
+                    </button>
+                    <button class="mode-btn" data-mode="truefalse">
+                        <span class="place" data-art="truefalse" aria-hidden="true"></span>
+                        <span class="mode-name" data-i18n="trueFalse">True or False</span>
+                        <span class="mode-desc" data-i18n="trueFalseDesc">Is the equation correct?</span>
+                    </button>
+                </div>
             </div>
         </div>
 
         <!-- Game Screen -->
         <div id="game-screen" class="screen">
             <div class="game-header">
-                <button class="back-btn" data-target="mode-screen">← <span data-i18n="back">Back</span></button>
+                <button class="back-btn" data-target="mode-screen"><span class="arrow" aria-hidden="true">&#8592;</span> <span data-i18n="back">Back</span></button>
                 <div class="game-stats">
-                    <div class="stat">
-                        <span class="stat-icon">⭐</span>
-                        <span id="score">0</span>
-                    </div>
-                    <div class="stat">
-                        <span class="stat-icon">🔥</span>
-                        <span id="streak">0</span>
-                    </div>
-                    <div class="stat">
-                        <span class="stat-icon">❤️</span>
-                        <span id="lives">5</span>
-                    </div>
-                </div>
-                <div class="timer-container">
-                    <span class="stat-icon">⏱️</span>
-                    <span id="timer">60</span>
+                    <div class="stat"><span class="stat-label" data-i18n="score">Score</span><span id="score">0</span></div>
+                    <div class="stat"><span class="stat-label" data-i18n="streakLabel">In a row</span><span id="streak">0</span></div>
+                    <div class="stat"><span class="stat-label" data-i18n="livesLabel">Lives</span><span id="lives" class="lives">5</span></div>
+                    <div class="stat"><span class="stat-label" data-i18n="timeLabel">Time</span><span id="timer">60</span></div>
                 </div>
             </div>
 
             <!-- Prize Collection Display -->
             <div id="prize-collection" class="prize-collection hidden">
-                <span class="prize-collection-label">🎁 <span data-i18n="prizes">Prizes:</span></span>
+                <span class="prize-collection-label"><span data-i18n="prizes">Prizes:</span></span>
                 <div id="collected-prizes" class="collected-prizes"></div>
             </div>
 
             <div class="game-character">
-                <span id="game-character-emoji"></span>
+                <span id="game-character-emoji" class="pal"></span>
                 <div id="character-speech" class="speech-bubble" data-i18n="letsDoThis">Let's do this!</div>
             </div>
 
@@ -422,15 +356,13 @@
                 <!-- Game content will be inserted here -->
             </div>
 
-            <div id="feedback" class="feedback hidden">
-                <span class="feedback-emoji"></span>
+            <div id="feedback" class="feedback hidden" role="status">
+                <span class="feedback-emoji" aria-hidden="true"></span>
                 <span class="feedback-text"></span>
             </div>
 
-            <div class="progress-container">
-                <div class="progress-bar">
-                    <div id="progress-fill" class="progress-fill"></div>
-                </div>
+            <div class="progress-container" id="progress">
+                <div id="marks" class="marks" aria-hidden="true"></div>
                 <span id="progress-text">Question 1 of 10</span>
             </div>
         </div>
@@ -438,10 +370,10 @@
         <!-- Power of Numbers Learning Tab -->
         <div id="power-screen" class="screen">
             <div class="screen-header">
-                <button class="back-btn" data-target="welcome-screen">← <span data-i18n="back">Back</span></button>
+                <button class="back-btn" data-target="welcome-screen"><span class="arrow" aria-hidden="true">&#8592;</span> <span data-i18n="back">Back</span></button>
                 <span id="power-player-display" class="player-info"></span>
             </div>
-            <h1 class="title">🔢 <span data-i18n="powerOfNumbers">Power of Numbers</span> 🔢</h1>
+            <h1 class="title"><span data-i18n="powerOfNumbers">Power of Numbers</span></h1>
             <p class="subtitle" data-i18n="learnExponents">Learn about exponents and powers!</p>
 
             <div class="power-tabs">
@@ -494,12 +426,10 @@
                         </div>
                         <div class="anatomy-labels">
                             <div class="anatomy-label base-label">
-                                <span class="label-arrow">↑</span>
                                 <span data-i18n="baseLabel">Base</span>
                                 <span class="label-desc" data-i18n="baseDesc">(the number we multiply)</span>
                             </div>
                             <div class="anatomy-label exp-label">
-                                <span class="label-arrow">↑</span>
                                 <span data-i18n="exponentLabel">Exponent</span>
                                 <span class="label-desc" data-i18n="exponentDesc">(how many times)</span>
                             </div>
@@ -512,16 +442,16 @@
                     <h3 data-i18n="squareNumbers">Square Numbers (²)</h3>
                     <p data-i18n="squareExplanation">When the exponent is 2, we call it "squared":</p>
                     <div class="squares-grid">
-                        <div class="square-item">1² = 1</div>
-                        <div class="square-item">2² = 4</div>
-                        <div class="square-item">3² = 9</div>
-                        <div class="square-item">4² = 16</div>
-                        <div class="square-item">5² = 25</div>
-                        <div class="square-item">6² = 36</div>
-                        <div class="square-item">7² = 49</div>
-                        <div class="square-item">8² = 64</div>
-                        <div class="square-item">9² = 81</div>
-                        <div class="square-item">10² = 100</div>
+                        <figure class="square-item"><span class="dots" style="--n:1"></span><figcaption>1² = 1</figcaption></figure>
+                        <figure class="square-item"><span class="dots" style="--n:2"></span><figcaption>2² = 4</figcaption></figure>
+                        <figure class="square-item"><span class="dots" style="--n:3"></span><figcaption>3² = 9</figcaption></figure>
+                        <figure class="square-item"><span class="dots" style="--n:4"></span><figcaption>4² = 16</figcaption></figure>
+                        <figure class="square-item"><span class="dots" style="--n:5"></span><figcaption>5² = 25</figcaption></figure>
+                        <figure class="square-item"><span class="dots" style="--n:6"></span><figcaption>6² = 36</figcaption></figure>
+                        <figure class="square-item"><span class="dots" style="--n:7"></span><figcaption>7² = 49</figcaption></figure>
+                        <figure class="square-item"><span class="dots" style="--n:8"></span><figcaption>8² = 64</figcaption></figure>
+                        <figure class="square-item"><span class="dots" style="--n:9"></span><figcaption>9² = 81</figcaption></figure>
+                        <figure class="square-item"><span class="dots" style="--n:10"></span><figcaption>10² = 100</figcaption></figure>
                     </div>
                 </div>
 
@@ -538,7 +468,7 @@
                 </div>
 
                 <button class="big-button" id="start-power-game">
-                    🎮 <span data-i18n="playPowerGame">Play Power Game!</span> 🎮
+                    <span data-i18n="playPowerGame">Play Power Game!</span>
                 </button>
             </div>
 
@@ -548,17 +478,14 @@
                     <h3 data-i18n="chooseDifficulty">Choose Difficulty</h3>
                     <div class="difficulty-buttons">
                         <button class="difficulty-btn" data-difficulty="easy">
-                            <span class="diff-icon">🌱</span>
                             <span class="diff-name" data-i18n="easy">Easy</span>
                             <span class="diff-desc" data-i18n="easyDesc">Squares (1-5)²</span>
                         </button>
                         <button class="difficulty-btn" data-difficulty="medium">
-                            <span class="diff-icon">🌿</span>
                             <span class="diff-name" data-i18n="medium">Medium</span>
                             <span class="diff-desc" data-i18n="mediumDesc">Squares (1-10)²</span>
                         </button>
                         <button class="difficulty-btn" data-difficulty="hard">
-                            <span class="diff-icon">🌳</span>
                             <span class="diff-name" data-i18n="hard">Hard</span>
                             <span class="diff-desc" data-i18n="hardDesc">Squares & Cubes</span>
                         </button>
@@ -570,29 +497,17 @@
         <!-- Power Game Screen -->
         <div id="power-game-screen" class="screen">
             <div class="game-header">
-                <button class="back-btn" data-target="power-screen">← <span data-i18n="back">Back</span></button>
+                <button class="back-btn" data-target="power-screen"><span class="arrow" aria-hidden="true">&#8592;</span> <span data-i18n="back">Back</span></button>
                 <div class="game-stats">
-                    <div class="stat">
-                        <span class="stat-icon">⭐</span>
-                        <span id="power-score">0</span>
-                    </div>
-                    <div class="stat">
-                        <span class="stat-icon">🔥</span>
-                        <span id="power-streak">0</span>
-                    </div>
-                    <div class="stat">
-                        <span class="stat-icon">❤️</span>
-                        <span id="power-lives">5</span>
-                    </div>
-                </div>
-                <div class="timer-container">
-                    <span class="stat-icon">⏱️</span>
-                    <span id="power-timer">60</span>
+                    <div class="stat"><span class="stat-label" data-i18n="score">Score</span><span id="power-score">0</span></div>
+                    <div class="stat"><span class="stat-label" data-i18n="streakLabel">In a row</span><span id="power-streak">0</span></div>
+                    <div class="stat"><span class="stat-label" data-i18n="livesLabel">Lives</span><span id="power-lives" class="lives">5</span></div>
+                    <div class="stat"><span class="stat-label" data-i18n="timeLabel">Time</span><span id="power-timer">60</span></div>
                 </div>
             </div>
 
             <div class="game-character">
-                <span id="power-game-character">🧙‍♂️</span>
+                <span id="power-game-character" class="pal"></span>
                 <div id="power-character-speech" class="speech-bubble" data-i18n="letsDoThis">Let's do this!</div>
             </div>
 
@@ -600,15 +515,13 @@
                 <!-- Power game content will be inserted here -->
             </div>
 
-            <div id="power-feedback" class="feedback hidden">
-                <span class="feedback-emoji"></span>
+            <div id="power-feedback" class="feedback hidden" role="status">
+                <span class="feedback-emoji" aria-hidden="true"></span>
                 <span class="feedback-text"></span>
             </div>
 
-            <div class="progress-container">
-                <div class="progress-bar">
-                    <div id="power-progress-fill" class="progress-fill"></div>
-                </div>
+            <div class="progress-container" id="power-progress">
+                <div id="power-marks" class="marks" aria-hidden="true"></div>
                 <span id="power-progress-text">Question 1 of 10</span>
             </div>
         </div>
@@ -616,30 +529,18 @@
         <!-- Results Screen -->
         <div id="results-screen" class="screen">
             <div class="results-content">
-                <h1 id="results-title" class="title">🎉 Great Job! 🎉</h1>
+                <div class="grade-mark">
+                    <span id="correct-count" class="mark-value">0</span>
+                    <span class="stat-label" data-i18n="correctLabel">Correct</span>
+                </div>
+                <h1 id="results-title" class="title"></h1>
                 <div id="results-character" class="results-character"></div>
+                <div id="stars-earned" class="stars-earned" aria-hidden="true"><span data-art="🌟"></span><span data-art="🌟"></span><span data-art="🌟"></span></div>
 
-                <div class="results-stats">
-                    <div class="result-item">
-                        <span class="result-icon">⭐</span>
-                        <span class="result-label" data-i18n="score">Score</span>
-                        <span id="final-score" class="result-value">0</span>
-                    </div>
-                    <div class="result-item">
-                        <span class="result-icon">✅</span>
-                        <span class="result-label" data-i18n="correctLabel">Correct</span>
-                        <span id="correct-count" class="result-value">0</span>
-                    </div>
-                    <div class="result-item">
-                        <span class="result-icon">🔥</span>
-                        <span class="result-label" data-i18n="bestStreak">Best Streak</span>
-                        <span id="best-streak" class="result-value">0</span>
-                    </div>
-                </div>
-
-                <div id="stars-earned" class="stars-earned">
-                    <span>⭐</span><span>⭐</span><span>⭐</span>
-                </div>
+                <dl class="results-stats">
+                    <div class="result-item"><dt data-i18n="score">Score</dt><dd id="final-score">0</dd></div>
+                    <div class="result-item"><dt data-i18n="bestStreak">Best Streak</dt><dd id="best-streak">0</dd></div>
+                </dl>
 
                 <div id="prizes-won" class="prizes-won hidden">
                     <h3 id="prizes-title" class="prizes-title" data-i18n="prizesWon">Prizes Won!</h3>
@@ -649,24 +550,31 @@
                 <div id="achievements" class="achievements"></div>
 
                 <div class="results-buttons">
-                    <button id="play-again-btn" class="big-button">🔄 <span data-i18n="playAgain">Play Again</span></button>
-                    <button id="change-mode-btn" class="secondary-button">🎮 <span data-i18n="differentGame">Different Game</span></button>
-                    <button id="home-btn" class="secondary-button">🏠 <span data-i18n="home">Home</span></button>
+                    <button id="play-again-btn" class="big-button"><span data-i18n="playAgain">Play Again</span></button>
+                    <button id="change-mode-btn" class="secondary-button"><span data-i18n="differentGame">Different Game</span></button>
+                    <button id="home-btn" class="secondary-button"><span data-i18n="home">Home</span></button>
                 </div>
             </div>
         </div>
     </div>
 
+    <footer class="site-footer">
+        Powered by <a href="https://www.e-studios.net" target="_blank" rel="noopener">e·studios</a>
+        <a href="https://paypal.me/elvisbrahm" target="_blank" rel="noopener">Donate</a>
+    </footer>
+
     <!-- Confetti Canvas -->
     <canvas id="confetti-canvas"></canvas>
 
     <!-- Sound toggle -->
-    <button id="sound-toggle" class="sound-toggle">🔊</button>
+    <button id="sound-toggle" class="sound-toggle">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 19V5L7.5 9.5z"/><path class="wave" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/><path class="mute" d="M16 9.500l5 5M21 9.500l-5 5"/></svg>
+    </button>
 
     <!-- PIN Entry Modal -->
     <div id="pin-modal" class="modal hidden">
         <div class="modal-content pin-modal-content">
-            <div class="pin-modal-avatar" id="pin-modal-avatar">🦊</div>
+            <div class="pin-modal-avatar" id="pin-modal-avatar"></div>
             <h2 id="pin-modal-name">Player</h2>
             <p data-i18n="enterPin">Enter your PIN:</p>
             <div class="pin-input-container" id="pin-verify-container">
@@ -697,36 +605,17 @@
 
     <!-- Prize Popup -->
     <div id="prize-popup" class="prize-popup hidden">
-        <div class="prize-popup-content">
-            <div class="prize-burst">
-                <span class="burst-star">⭐</span>
-                <span class="burst-star">🌟</span>
-                <span class="burst-star">✨</span>
-                <span class="burst-star">💫</span>
-                <span class="burst-star">⭐</span>
-                <span class="burst-star">🌟</span>
-                <span class="burst-star">✨</span>
-                <span class="burst-star">💫</span>
-            </div>
-            <div class="prize-sparkles">
-                <span class="sparkle">✨</span>
-                <span class="sparkle">⭐</span>
-                <span class="sparkle">✨</span>
-            </div>
-            <h2 class="prize-title">🎉 <span data-i18n="youWonPrize">YOU WON A PRIZE!</span> 🎉</h2>
-            <div id="prize-emoji" class="prize-emoji">🎁</div>
-            <div id="prize-name" class="prize-name">Gift Box</div>
-            <div id="prize-points" class="prize-points">+15 bonus points!</div>
-            <div id="prize-streak-msg" class="prize-streak-msg">3 in a row!</div>
+        <div class="prize-popup-content" role="status">
+            <div id="prize-emoji" class="prize-emoji"></div>
+            <h2 class="prize-title" data-i18n="youWonPrize">You won a prize</h2>
+            <div id="prize-name" class="prize-name"></div>
+            <div id="prize-points" class="prize-points"></div>
+            <div id="prize-streak-msg" class="prize-streak-msg"></div>
         </div>
     </div>
 
+    <script src="art.js"></script>
     <script src="game.js"></script>
 
-    <footer style="text-align: center; padding: 20px; opacity: 0.6; font-size: 0.85rem;">
-        Powered by <a href="https://www.e-studios.net" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline;">e·studios</a>
-        <span style="margin: 0 8px;">•</span>
-        <a href="https://paypal.me/elvisbrahm" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline;">Donate ❤️</a>
-    </footer>
 </body>
 </html>

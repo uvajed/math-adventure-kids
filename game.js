@@ -5,21 +5,34 @@ let currentLanguage = 'sq';
 
 const translations = {
     en: {
+        // Exercise book labels
+        subjectLabel: 'Subject',
+        subjectName: 'Maths',
+        streakLabel: 'In a row',
+        livesLabel: 'Lives',
+        timeLabel: 'Time',
+        livesLeft: '{count} of 5 lives left',
+        soundOn: 'Turn sound on',
+        soundOff: 'Turn sound off',
+        circumference: 'Circumference',
+        percentOf: '{percent}% of {whole} = ?',
+        whatPercent: '{part} is ?% of {whole}',
+
         // App title and main
-        appTitle: 'Math Adventure!',
-        funMathForKids: 'Fun Math for Kids!',
+        appTitle: 'Math Adventure',
+        funMathForKids: 'Fun Math for Kids',
         whoIsPlaying: "Who's playing today?",
         addNewPlayer: 'Add New Player',
         managePlayers: 'Manage Players',
 
         // Registration
-        createProfile: 'Create Your Profile!',
-        letsGetSetup: "Let's get you set up for learning!",
+        createProfile: 'Create Your Profile',
+        letsGetSetup: "Let's get you set up for learning",
         whatsYourName: "What's your name?",
         enterName: 'Enter your name...',
-        pickAvatar: 'Pick your avatar!',
+        pickAvatar: 'Pick your avatar',
         selectGradeLevels: 'Select your grade levels:',
-        canChooseMultiple: 'You can choose one or more!',
+        canChooseMultiple: 'You can choose one or more',
         selectAllGrades: 'Select All Grades',
         createProfileBtn: 'Create Profile',
         selectLanguage: 'Choose your language:',
@@ -75,44 +88,44 @@ const translations = {
         totalStars: 'Total Stars',
         bestStreak: 'Best Streak',
         collectedPrizes: 'Collected Prizes',
-        startAdventure: 'Start Adventure!',
+        startAdventure: 'Start Adventure',
         switchPlayer: 'Switch Player',
 
         // Grade selection
-        chooseLevel: 'Choose Your Level!',
+        chooseLevel: 'Choose Your Level',
         pickLevel: 'Pick the level you want to practice',
 
         // Game mode selection
-        chooseGame: 'Choose Your Game!',
+        chooseGame: 'Choose Your Game',
         fillTheGap: 'Fill the Gap',
-        fillTheGapDesc: 'Find the missing number!',
+        fillTheGapDesc: 'Find the missing number',
         quickQuiz: 'Quick Quiz',
-        quickQuizDesc: 'Answer as fast as you can!',
+        quickQuizDesc: 'Answer as fast as you can',
         matchGame: 'Match Game',
-        matchGameDesc: 'Match problems with answers!',
+        matchGameDesc: 'Match problems with answers',
         bubblePop: 'Bubble Pop',
-        bubblePopDesc: 'Pop the right answer!',
+        bubblePopDesc: 'Pop the right answer',
         speedChallenge: 'Speed Challenge',
         speedChallengeDesc: 'How many can you solve?',
         memoryMatch: 'Memory Match',
-        memoryMatchDesc: 'Find matching pairs!',
+        memoryMatchDesc: 'Find matching pairs',
         numberOrder: 'Number Order',
-        numberOrderDesc: 'Sort the numbers!',
+        numberOrderDesc: 'Sort the numbers',
         trueFalse: 'True or False',
         trueFalseDesc: 'Is the equation correct?',
         timedChallenge: 'Timed Challenge',
-        timedChallengeDesc: 'Beat the clock!',
+        timedChallengeDesc: 'Beat the clock',
         wordProblems: 'Word Problems',
-        wordProblemsDesc: 'Real-world math!',
+        wordProblemsDesc: 'Real-world math',
         equationSolver: 'Equation Solver',
-        equationSolverDesc: 'Solve for X!',
+        equationSolverDesc: 'Solve for X',
         geometryGames: 'Geometry',
-        geometryGamesDesc: 'Shapes & angles!',
+        geometryGamesDesc: 'Shapes & angles',
         true: 'True',
         false: 'False',
         sortAscending: 'Sort smallest to largest',
         sortDescending: 'Sort largest to smallest',
-        timeUp: 'Time is up!',
+        timeUp: 'Time is up',
         questionsAnswered: 'Questions Answered',
 
         // Word problem content
@@ -159,40 +172,40 @@ const translations = {
 
         // Game screen
         back: 'Back',
-        checkAnswer: 'Check Answer!',
+        checkAnswer: 'Check Answer',
         questionOf: 'Question {current} of {total}',
         prizes: 'Prizes:',
 
         // Character speech
         letsDoThis: "Let's do this!",
         encouragement: [
-            "You've got this! 💪",
-            "Keep going! 🌟",
-            "Almost there! 🎯",
-            "You're doing great! 🎉",
-            "Fantastic! ✨",
-            "Way to go! 🚀"
+            "You've got this!",
+            "Keep going!",
+            "Almost there!",
+            "You're doing great!",
+            "Fantastic!",
+            "Way to go!"
         ],
         correct: [
-            "Excellent! 🎉",
-            "Perfect! ⭐",
-            "Amazing! 🌟",
-            "Brilliant! 💫",
-            "Superstar! 🏆",
-            "Wonderful! 🎊"
+            "Excellent!",
+            "Perfect!",
+            "Amazing!",
+            "Brilliant!",
+            "Superstar!",
+            "Wonderful!"
         ],
         incorrect: [
-            "Try again! 💪",
-            "Almost! 🤔",
-            "Keep trying! 🌈",
-            "You can do it! ⭐",
-            "Don't give up! 🎯"
+            "Try again!",
+            "Almost!",
+            "Keep trying!",
+            "You can do it!",
+            "Don't give up!"
         ],
         streak: [
-            "On fire! 🔥",
-            "Unstoppable! 💥",
-            "Incredible streak! ⚡",
-            "Math wizard! 🧙‍♂️"
+            "On fire!",
+            "Unstoppable!",
+            "Incredible streak!",
+            "Math wizard!"
         ],
 
         // Feedback
@@ -200,10 +213,10 @@ const translations = {
         answerWas: 'The answer was {answer}',
 
         // Prize popup
-        youWonPrize: 'YOU WON A PRIZE!',
-        bonusPoints: '+{points} bonus points!',
-        inARow: '{count} in a row!',
-        prizesWon: 'Prizes Won!',
+        youWonPrize: 'You won a prize',
+        bonusPoints: '+{points} bonus points',
+        inARow: '{count} in a row',
+        prizesWon: 'Prizes Won',
 
         // Prize names
         prizeNames: {
@@ -230,9 +243,9 @@ const translations = {
         },
 
         // Results screen
-        amazingJob: 'Amazing Job!',
-        goodTry: 'Good Try!',
-        keepPracticing: 'Keep Practicing!',
+        amazingJob: 'Amazing Job',
+        goodTry: 'Good Try',
+        keepPracticing: 'Keep Practicing',
         score: 'Score',
         correctLabel: 'Correct',
         playAgain: 'Play Again',
@@ -240,11 +253,11 @@ const translations = {
         home: 'Home',
 
         // Achievements
-        perfectScore: 'Perfect Score!',
-        hotStreak: 'Hot Streak!',
-        mathStar: 'Math Star!',
-        flawless: 'Flawless!',
-        prizeCollector: 'Prize Collector!',
+        perfectScore: 'Perfect Score',
+        hotStreak: 'Hot Streak',
+        mathStar: 'Math Star',
+        flawless: 'Flawless',
+        prizeCollector: 'Prize Collector',
 
         // Fraction problems
         whichIsBigger: 'Which is bigger: {f1} or {f2}?',
@@ -256,7 +269,7 @@ const translations = {
 
         // PIN related
         createPin: 'Create a 4-digit PIN:',
-        pinHint: 'This keeps your profile private!',
+        pinHint: 'This keeps your profile private',
         enterPin: 'Enter your PIN:',
         wrongPin: 'Wrong PIN! Try again.',
         changePin: 'Change PIN:',
@@ -266,7 +279,7 @@ const translations = {
         // Power of Numbers
         learnPowers: 'Learn Powers',
         powerOfNumbers: 'Power of Numbers',
-        learnExponents: 'Learn about exponents and powers!',
+        learnExponents: 'Learn about exponents and powers',
         learnTab: 'Learn',
         playTab: 'Play',
         whatArePowers: 'What are Powers?',
@@ -281,7 +294,7 @@ const translations = {
         squareExplanation: 'When the exponent is 2, we call it "squared":',
         cubeNumbers: 'Cube Numbers (³)',
         cubeExplanation: 'When the exponent is 3, we call it "cubed":',
-        playPowerGame: 'Play Power Game!',
+        playPowerGame: 'Play Power Game',
         chooseDifficulty: 'Choose Difficulty',
         easy: 'Easy',
         easyDesc: 'Squares (1-5)²',
@@ -290,24 +303,37 @@ const translations = {
         hard: 'Hard',
         hardDesc: 'Squares & Cubes',
         whatIs: 'What is',
-        powerWizard: 'Power Wizard!'
+        powerWizard: 'Power Wizard'
     },
     de: {
+        // Exercise book labels
+        subjectLabel: 'Fach',
+        subjectName: 'Mathe',
+        streakLabel: 'In Folge',
+        livesLabel: 'Leben',
+        timeLabel: 'Zeit',
+        livesLeft: 'Noch {count} von 5 Leben',
+        soundOn: 'Ton einschalten',
+        soundOff: 'Ton ausschalten',
+        circumference: 'Umfang',
+        percentOf: '{percent}% von {whole} = ?',
+        whatPercent: '{part} sind ?% von {whole}',
+
         // App title and main
-        appTitle: 'Mathe-Abenteuer!',
-        funMathForKids: 'Mathe-Spaß für Kinder!',
+        appTitle: 'Mathe-Abenteuer',
+        funMathForKids: 'Mathe-Spaß für Kinder',
         whoIsPlaying: 'Wer spielt heute?',
         addNewPlayer: 'Neuen Spieler hinzufügen',
         managePlayers: 'Spieler verwalten',
 
         // Registration
-        createProfile: 'Erstelle dein Profil!',
-        letsGetSetup: 'Lass uns alles einrichten!',
+        createProfile: 'Erstelle dein Profil',
+        letsGetSetup: 'Lass uns alles einrichten',
         whatsYourName: 'Wie heißt du?',
         enterName: 'Gib deinen Namen ein...',
-        pickAvatar: 'Wähle deinen Avatar!',
+        pickAvatar: 'Wähle deinen Avatar',
         selectGradeLevels: 'Wähle deine Klassenstufen:',
-        canChooseMultiple: 'Du kannst eine oder mehrere wählen!',
+        canChooseMultiple: 'Du kannst eine oder mehrere wählen',
         selectAllGrades: 'Alle Klassen auswählen',
         createProfileBtn: 'Profil erstellen',
         selectLanguage: 'Wähle deine Sprache:',
@@ -363,44 +389,44 @@ const translations = {
         totalStars: 'Sterne gesamt',
         bestStreak: 'Beste Serie',
         collectedPrizes: 'Gesammelte Preise',
-        startAdventure: 'Abenteuer starten!',
+        startAdventure: 'Abenteuer starten',
         switchPlayer: 'Spieler wechseln',
 
         // Grade selection
-        chooseLevel: 'Wähle dein Level!',
+        chooseLevel: 'Wähle dein Level',
         pickLevel: 'Wähle das Level zum Üben',
 
         // Game mode selection
-        chooseGame: 'Wähle dein Spiel!',
+        chooseGame: 'Wähle dein Spiel',
         fillTheGap: 'Lücke füllen',
-        fillTheGapDesc: 'Finde die fehlende Zahl!',
+        fillTheGapDesc: 'Finde die fehlende Zahl',
         quickQuiz: 'Schnelles Quiz',
-        quickQuizDesc: 'Antworte so schnell du kannst!',
+        quickQuizDesc: 'Antworte so schnell du kannst',
         matchGame: 'Zuordnungsspiel',
-        matchGameDesc: 'Ordne Aufgaben den Lösungen zu!',
+        matchGameDesc: 'Ordne Aufgaben den Lösungen zu',
         bubblePop: 'Blasen platzen',
-        bubblePopDesc: 'Platze die richtige Antwort!',
+        bubblePopDesc: 'Platze die richtige Antwort',
         speedChallenge: 'Schnelligkeitstest',
         speedChallengeDesc: 'Wie viele schaffst du?',
         memoryMatch: 'Memory-Spiel',
-        memoryMatchDesc: 'Finde passende Paare!',
+        memoryMatchDesc: 'Finde passende Paare',
         numberOrder: 'Zahlen ordnen',
-        numberOrderDesc: 'Sortiere die Zahlen!',
+        numberOrderDesc: 'Sortiere die Zahlen',
         trueFalse: 'Wahr oder Falsch',
         trueFalseDesc: 'Stimmt die Gleichung?',
         timedChallenge: 'Zeitchallenge',
-        timedChallengeDesc: 'Schlag die Uhr!',
+        timedChallengeDesc: 'Schlag die Uhr',
         wordProblems: 'Textaufgaben',
-        wordProblemsDesc: 'Mathe im Alltag!',
+        wordProblemsDesc: 'Mathe im Alltag',
         equationSolver: 'Gleichungslöser',
-        equationSolverDesc: 'Löse nach X!',
+        equationSolverDesc: 'Löse nach X',
         geometryGames: 'Geometrie',
-        geometryGamesDesc: 'Formen & Winkel!',
+        geometryGamesDesc: 'Formen & Winkel',
         true: 'Wahr',
         false: 'Falsch',
         sortAscending: 'Sortiere von klein nach groß',
         sortDescending: 'Sortiere von groß nach klein',
-        timeUp: 'Zeit ist um!',
+        timeUp: 'Zeit ist um',
         questionsAnswered: 'Beantwortete Fragen',
 
         // Word problem content
@@ -447,40 +473,40 @@ const translations = {
 
         // Game screen
         back: 'Zurück',
-        checkAnswer: 'Antwort prüfen!',
+        checkAnswer: 'Antwort prüfen',
         questionOf: 'Frage {current} von {total}',
         prizes: 'Preise:',
 
         // Character speech
         letsDoThis: 'Los geht\'s!',
         encouragement: [
-            "Du schaffst das! 💪",
-            "Weiter so! 🌟",
-            "Fast geschafft! 🎯",
-            "Du machst das toll! 🎉",
-            "Fantastisch! ✨",
-            "Super gemacht! 🚀"
+            "Du schaffst das!",
+            "Weiter so!",
+            "Fast geschafft!",
+            "Du machst das toll!",
+            "Fantastisch!",
+            "Super gemacht!"
         ],
         correct: [
-            "Ausgezeichnet! 🎉",
-            "Perfekt! ⭐",
-            "Toll! 🌟",
-            "Brillant! 💫",
-            "Superstar! 🏆",
-            "Wunderbar! 🎊"
+            "Ausgezeichnet!",
+            "Perfekt!",
+            "Toll!",
+            "Brillant!",
+            "Superstar!",
+            "Wunderbar!"
         ],
         incorrect: [
-            "Versuch's nochmal! 💪",
-            "Fast! 🤔",
-            "Weiter versuchen! 🌈",
-            "Du schaffst es! ⭐",
-            "Gib nicht auf! 🎯"
+            "Versuch's nochmal!",
+            "Fast!",
+            "Weiter versuchen!",
+            "Du schaffst es!",
+            "Gib nicht auf!"
         ],
         streak: [
-            "Auf Feuer! 🔥",
-            "Nicht zu stoppen! 💥",
-            "Unglaubliche Serie! ⚡",
-            "Mathe-Zauberer! 🧙‍♂️"
+            "Auf Feuer!",
+            "Nicht zu stoppen!",
+            "Unglaubliche Serie!",
+            "Mathe-Zauberer!"
         ],
 
         // Feedback
@@ -488,10 +514,10 @@ const translations = {
         answerWas: 'Die Antwort war {answer}',
 
         // Prize popup
-        youWonPrize: 'DU HAST EINEN PREIS GEWONNEN!',
-        bonusPoints: '+{points} Bonuspunkte!',
-        inARow: '{count} hintereinander!',
-        prizesWon: 'Gewonnene Preise!',
+        youWonPrize: 'Du hast einen Preis gewonnen',
+        bonusPoints: '+{points} Bonuspunkte',
+        inARow: '{count} hintereinander',
+        prizesWon: 'Gewonnene Preise',
 
         // Prize names
         prizeNames: {
@@ -518,9 +544,9 @@ const translations = {
         },
 
         // Results screen
-        amazingJob: 'Toll gemacht!',
-        goodTry: 'Guter Versuch!',
-        keepPracticing: 'Weiter üben!',
+        amazingJob: 'Toll gemacht',
+        goodTry: 'Guter Versuch',
+        keepPracticing: 'Weiter üben',
         score: 'Punkte',
         correctLabel: 'Richtig',
         playAgain: 'Nochmal spielen',
@@ -528,11 +554,11 @@ const translations = {
         home: 'Startseite',
 
         // Achievements
-        perfectScore: 'Perfekte Punktzahl!',
-        hotStreak: 'Heiße Serie!',
-        mathStar: 'Mathe-Star!',
-        flawless: 'Fehlerlos!',
-        prizeCollector: 'Preissammler!',
+        perfectScore: 'Perfekte Punktzahl',
+        hotStreak: 'Heiße Serie',
+        mathStar: 'Mathe-Star',
+        flawless: 'Fehlerlos',
+        prizeCollector: 'Preissammler',
 
         // Fraction problems
         whichIsBigger: 'Was ist größer: {f1} oder {f2}?',
@@ -544,7 +570,7 @@ const translations = {
 
         // PIN related
         createPin: 'Erstelle eine 4-stellige PIN:',
-        pinHint: 'Das hält dein Profil privat!',
+        pinHint: 'Das hält dein Profil privat',
         enterPin: 'Gib deine PIN ein:',
         wrongPin: 'Falsche PIN! Versuche es erneut.',
         changePin: 'PIN ändern:',
@@ -554,7 +580,7 @@ const translations = {
         // Power of Numbers
         learnPowers: 'Potenzen lernen',
         powerOfNumbers: 'Potenzen',
-        learnExponents: 'Lerne über Exponenten und Potenzen!',
+        learnExponents: 'Lerne über Exponenten und Potenzen',
         learnTab: 'Lernen',
         playTab: 'Spielen',
         whatArePowers: 'Was sind Potenzen?',
@@ -569,7 +595,7 @@ const translations = {
         squareExplanation: 'Wenn der Exponent 2 ist, sagen wir "zum Quadrat":',
         cubeNumbers: 'Kubikzahlen (³)',
         cubeExplanation: 'Wenn der Exponent 3 ist, sagen wir "hoch drei":',
-        playPowerGame: 'Potenzen-Spiel spielen!',
+        playPowerGame: 'Potenzen-Spiel spielen',
         chooseDifficulty: 'Schwierigkeit wählen',
         easy: 'Einfach',
         easyDesc: 'Quadrate (1-5)²',
@@ -578,24 +604,37 @@ const translations = {
         hard: 'Schwer',
         hardDesc: 'Quadrate & Kuben',
         whatIs: 'Was ist',
-        powerWizard: 'Potenzen-Zauberer!'
+        powerWizard: 'Potenzen-Zauberer'
     },
     sq: {
+        // Exercise book labels
+        subjectLabel: 'Lënda',
+        subjectName: 'Matematikë',
+        streakLabel: 'Radhazi',
+        livesLabel: 'Jetë',
+        timeLabel: 'Koha',
+        livesLeft: '{count} nga 5 jetë',
+        soundOn: 'Ndize zërin',
+        soundOff: 'Fike zërin',
+        circumference: 'Perimetri',
+        percentOf: '{percent}% e {whole} = ?',
+        whatPercent: '{part} është ?% e {whole}',
+
         // App title and main
-        appTitle: 'Aventura e Matematikës!',
-        funMathForKids: 'Matematikë Argëtuese për Fëmijë!',
+        appTitle: 'Aventura e Matematikës',
+        funMathForKids: 'Matematikë Argëtuese për Fëmijë',
         whoIsPlaying: 'Kush po luan sot?',
         addNewPlayer: 'Shto Lojtar të Ri',
         managePlayers: 'Menaxho Lojtarët',
 
         // Registration
-        createProfile: 'Krijo Profilin Tënd!',
-        letsGetSetup: 'Le të të përgatisim për të mësuar!',
+        createProfile: 'Krijo Profilin Tënd',
+        letsGetSetup: 'Le të të përgatisim për të mësuar',
         whatsYourName: 'Si të quajnë?',
         enterName: 'Shkruaj emrin tënd...',
-        pickAvatar: 'Zgjidh avatarin tënd!',
+        pickAvatar: 'Zgjidh avatarin tënd',
         selectGradeLevels: 'Zgjidh klasën tënde:',
-        canChooseMultiple: 'Mund të zgjedhësh një ose më shumë!',
+        canChooseMultiple: 'Mund të zgjedhësh një ose më shumë',
         selectAllGrades: 'Zgjidh të Gjitha Klasat',
         createProfileBtn: 'Krijo Profilin',
         selectLanguage: 'Zgjidh gjuhën tënde:',
@@ -651,44 +690,44 @@ const translations = {
         totalStars: 'Yje Gjithsej',
         bestStreak: 'Seria më e Mirë',
         collectedPrizes: 'Çmimet e Mbledhura',
-        startAdventure: 'Fillo Aventurën!',
+        startAdventure: 'Fillo Aventurën',
         switchPlayer: 'Ndrysho Lojtarin',
 
         // Grade selection
-        chooseLevel: 'Zgjidh Nivelin Tënd!',
+        chooseLevel: 'Zgjidh Nivelin Tënd',
         pickLevel: 'Zgjidh nivelin që dëshiron të praktikosh',
 
         // Game mode selection
-        chooseGame: 'Zgjidh Lojën Tënde!',
+        chooseGame: 'Zgjidh Lojën Tënde',
         fillTheGap: 'Plotëso Boshllëkun',
-        fillTheGapDesc: 'Gjej numrin që mungon!',
+        fillTheGapDesc: 'Gjej numrin që mungon',
         quickQuiz: 'Kuiz i Shpejtë',
-        quickQuizDesc: 'Përgjigju sa më shpejt!',
+        quickQuizDesc: 'Përgjigju sa më shpejt',
         matchGame: 'Loja e Përputhjes',
-        matchGameDesc: 'Përputh problemet me përgjigjet!',
+        matchGameDesc: 'Përputh problemet me përgjigjet',
         bubblePop: 'Plasni Flluska',
-        bubblePopDesc: 'Plasni përgjigjen e saktë!',
+        bubblePopDesc: 'Plasni përgjigjen e saktë',
         speedChallenge: 'Sfida e Shpejtësisë',
         speedChallengeDesc: 'Sa mund të zgjidhësh?',
         memoryMatch: 'Loja e Kujtesës',
-        memoryMatchDesc: 'Gjej çiftet përkatëse!',
+        memoryMatchDesc: 'Gjej çiftet përkatëse',
         numberOrder: 'Radhit Numrat',
-        numberOrderDesc: 'Radhit numrat!',
+        numberOrderDesc: 'Radhit numrat',
         trueFalse: 'E Vërtetë apo e Gabuar',
         trueFalseDesc: 'A është ekuacioni i saktë?',
         timedChallenge: 'Sfidë me Kohë',
-        timedChallengeDesc: 'Mund orën!',
+        timedChallengeDesc: 'Mund orën',
         wordProblems: 'Probleme me Fjalë',
-        wordProblemsDesc: 'Matematikë reale!',
+        wordProblemsDesc: 'Matematikë reale',
         equationSolver: 'Zgjidhës Ekuacionesh',
-        equationSolverDesc: 'Zgjidh për X!',
+        equationSolverDesc: 'Zgjidh për X',
         geometryGames: 'Gjeometri',
-        geometryGamesDesc: 'Forma & kënde!',
+        geometryGamesDesc: 'Forma & kënde',
         true: 'E Vërtetë',
         false: 'E Gabuar',
         sortAscending: 'Radhit nga më i vogli te më i madhi',
         sortDescending: 'Radhit nga më i madhi te më i vogli',
-        timeUp: 'Koha mbaroi!',
+        timeUp: 'Koha mbaroi',
         questionsAnswered: 'Pyetje të Përgjiguara',
 
         // Word problem content
@@ -735,40 +774,40 @@ const translations = {
 
         // Game screen
         back: 'Kthehu',
-        checkAnswer: 'Kontrollo Përgjigjen!',
+        checkAnswer: 'Kontrollo Përgjigjen',
         questionOf: 'Pyetja {current} nga {total}',
         prizes: 'Çmimet:',
 
         // Character speech
         letsDoThis: 'Le ta bëjmë!',
         encouragement: [
-            "Ti mundesh! 💪",
-            "Vazhdo kështu! 🌟",
-            "Pothuajse! 🎯",
-            "Po ia del shkëlqyer! 🎉",
-            "Fantastike! ✨",
-            "Bravo! 🚀"
+            "Ti mundesh!",
+            "Vazhdo kështu!",
+            "Pothuajse!",
+            "Po ia del shkëlqyer!",
+            "Fantastike!",
+            "Bravo!"
         ],
         correct: [
-            "Shkëlqyeshëm! 🎉",
-            "Perfekt! ⭐",
-            "Mahnitëse! 🌟",
-            "Brilante! 💫",
-            "Yll! 🏆",
-            "Mrekullueshëm! 🎊"
+            "Shkëlqyeshëm!",
+            "Perfekt!",
+            "Mahnitëse!",
+            "Brilante!",
+            "Yll!",
+            "Mrekullueshëm!"
         ],
         incorrect: [
-            "Provo përsëri! 💪",
-            "Pothuajse! 🤔",
-            "Vazhdo të provosh! 🌈",
-            "Ti mundesh! ⭐",
-            "Mos u dorëzo! 🎯"
+            "Provo përsëri!",
+            "Pothuajse!",
+            "Vazhdo të provosh!",
+            "Ti mundesh!",
+            "Mos u dorëzo!"
         ],
         streak: [
-            "Në zjarr! 🔥",
-            "I pandalshëm! 💥",
-            "Seri e pabesueshme! ⚡",
-            "Magjistar i matematikës! 🧙‍♂️"
+            "Në zjarr!",
+            "I pandalshëm!",
+            "Seri e pabesueshme!",
+            "Magjistar i matematikës!"
         ],
 
         // Feedback
@@ -776,10 +815,10 @@ const translations = {
         answerWas: 'Përgjigja ishte {answer}',
 
         // Prize popup
-        youWonPrize: 'FITOVE NJË ÇMIM!',
-        bonusPoints: '+{points} pikë bonus!',
-        inARow: '{count} radhazi!',
-        prizesWon: 'Çmimet e Fituara!',
+        youWonPrize: 'Fitove një çmim',
+        bonusPoints: '+{points} pikë bonus',
+        inARow: '{count} radhazi',
+        prizesWon: 'Çmimet e Fituara',
 
         // Prize names
         prizeNames: {
@@ -806,9 +845,9 @@ const translations = {
         },
 
         // Results screen
-        amazingJob: 'Punë e Shkëlqyer!',
-        goodTry: 'Provim i Mirë!',
-        keepPracticing: 'Vazhdo të Praktikosh!',
+        amazingJob: 'Punë e Shkëlqyer',
+        goodTry: 'Provim i Mirë',
+        keepPracticing: 'Vazhdo të Praktikosh',
         score: 'Pikët',
         correctLabel: 'Saktë',
         playAgain: 'Luaj Përsëri',
@@ -816,11 +855,11 @@ const translations = {
         home: 'Ballina',
 
         // Achievements
-        perfectScore: 'Pikë Perfekte!',
-        hotStreak: 'Seri e Nxehtë!',
-        mathStar: 'Yll Matematike!',
-        flawless: 'Pa Gabime!',
-        prizeCollector: 'Mbledhës Çmimesh!',
+        perfectScore: 'Pikë Perfekte',
+        hotStreak: 'Seri e Nxehtë',
+        mathStar: 'Yll Matematike',
+        flawless: 'Pa Gabime',
+        prizeCollector: 'Mbledhës Çmimesh',
 
         // Fraction problems
         whichIsBigger: 'Cila është më e madhe: {f1} apo {f2}?',
@@ -832,7 +871,7 @@ const translations = {
 
         // PIN related
         createPin: 'Krijo një PIN 4-shifror:',
-        pinHint: 'Kjo e mban profilin tënd privat!',
+        pinHint: 'Kjo e mban profilin tënd privat',
         enterPin: 'Shkruaj PIN-in tënd:',
         wrongPin: 'PIN i gabuar! Provo përsëri.',
         changePin: 'Ndrysho PIN:',
@@ -842,7 +881,7 @@ const translations = {
         // Power of Numbers
         learnPowers: 'Mëso Fuqitë',
         powerOfNumbers: 'Fuqia e Numrave',
-        learnExponents: 'Mëso për eksponentët dhe fuqitë!',
+        learnExponents: 'Mëso për eksponentët dhe fuqitë',
         learnTab: 'Mëso',
         playTab: 'Luaj',
         whatArePowers: 'Çfarë janë Fuqitë?',
@@ -857,7 +896,7 @@ const translations = {
         squareExplanation: 'Kur eksponenti është 2, e quajmë "në katror":',
         cubeNumbers: 'Numrat Kub (³)',
         cubeExplanation: 'Kur eksponenti është 3, e quajmë "në kub":',
-        playPowerGame: 'Luaj Lojën e Fuqive!',
+        playPowerGame: 'Luaj Lojën e Fuqive',
         chooseDifficulty: 'Zgjidh Vështirësinë',
         easy: 'E Lehtë',
         easyDesc: 'Katrorë (1-5)²',
@@ -866,7 +905,7 @@ const translations = {
         hard: 'E Vështirë',
         hardDesc: 'Katrorë & Kube',
         whatIs: 'Sa është',
-        powerWizard: 'Magjistar i Fuqive!'
+        powerWizard: 'Magjistar i Fuqive'
     }
 };
 
@@ -943,7 +982,10 @@ function updateAllTranslations() {
     });
 
     // Update page title
-    document.title = t('appTitle') + ' - Fun Learning for Kids!';
+    document.title = t('appTitle');
+    renderTitle();
+    document.documentElement.lang = currentLanguage;
+    updateSoundToggle();
 }
 
 // Available Avatars
@@ -1095,6 +1137,9 @@ const gradeConfig = {
     },
     // Grade 7: Pre-Algebra & Ratios
     7: {
+        addition: { min: 100, max: 2000 },
+        subtraction: { min: 100, max: 1000 },
+        multiplication: { min: 10, max: 50 },
         prealgebra: { type: 'simple' },
         ratios: true,
         proportions: true,
@@ -1157,6 +1202,105 @@ function getSpeech(type) {
     return messages[Math.floor(Math.random() * messages.length)];
 }
 
+// A game "run" ends when the player leaves or the game finishes. Anything
+// scheduled with later() is dropped if its run is over by the time it fires.
+let runId = 0;
+let lastGame = 'main'; // which game the results screen belongs to: 'main' or 'power'
+
+function later(callback, ms) {
+    const run = runId;
+    setTimeout(() => { if (run === runId) callback(); }, ms);
+}
+
+function escapeHtml(text) {
+    const div = document.createElement('div');
+    div.textContent = text;
+    return div.innerHTML;
+}
+
+
+// ===== Showing a problem =====
+// Sums are set large on one line, word-like problems as text.
+// `slot` is the answer box, which takes the place of the "?".
+function sumHtml(display, slot = '') {
+    const text = String(display);
+    const plain = text.replace(/<.*?>/g, '');
+    const wordy = plain.length > 22 || /[A-Za-zÀ-ÿ]{4}|, /.test(plain);
+    if (wordy) {
+        return `<div class="prose">${text}</div>` + (slot ? `<div class="answer-row">${slot}</div>` : '');
+    }
+
+    const inline = slot && text.includes('?');
+    return `<div class="sum" style="--n:${plain.length + (inline ? 4 : 0)}">${inline ? text.replace('?', slot) : text}</div>`
+        + (slot && !inline ? `<div class="answer-row"><span>x =</span>${slot}</div>` : '');
+}
+
+// Fill every element that asks for a picture
+function renderArt() {
+    document.querySelectorAll('[data-art]').forEach(el => el.innerHTML = art(el.dataset.art));
+}
+
+// Layered paper hills, a little different each time the page is built
+function renderScenery() {
+    const hill = (cls, top, rise, steps, seed) => {
+        let points = '0,400 ';
+        for (let i = 0; i <= steps; i++) {
+            const wave = Math.sin(i / steps * Math.PI * 2.3 + seed) * rise;
+            points += `${Math.round(i / steps * 1600)},${Math.round(top - wave - (i * seed * 7 % 5) * 5)} `;
+        }
+        points += '1600,400';
+        return `<polygon points="${points}" transform="translate(0 -7)" fill="#000" opacity=".16"/><polygon class="${cls}" points="${points}"/>`;
+    };
+    document.getElementById('scenery').innerHTML =
+        '<svg class="sun" viewBox="0 0 100 100"><polygon points="50,2 70,6 87,19 97,38 98,60 88,80 71,93 49,98 28,93 11,80 2,60 3,37 14,18 31,6"/></svg>'
+        + `<svg class="hills" viewBox="0 0 1600 400" preserveAspectRatio="none">${hill('far', 130, 70, 13, 1.1)}${hill('mid', 210, 55, 11, 3.2)}${hill('near', 300, 35, 9, 5.1)}</svg>`;
+}
+
+// The title, one strip of paper per word
+function renderTitle() {
+    const title = document.querySelector('.home-title');
+    title.setAttribute('aria-label', t('appTitle'));
+    title.innerHTML = t('appTitle').split(/[ ]|(?<=-)/).map(word => `<span aria-hidden="true">${word}</span>`).join('');
+}
+
+function renderLives(id, count) {
+    const el = document.getElementById(id);
+    el.innerHTML = Array.from({ length: 5 }, (_, i) => art(i < count ? 'apple' : 'gone')).join('');
+    el.setAttribute('role', 'img');
+    el.setAttribute('aria-label', t('livesLeft', { count: Math.max(0, count) }));
+}
+
+// A stepping stone per question. The player's animal walks along as answers come in.
+function renderMarks(prefix, marks, total) {
+    const here = Math.min(marks.length, total - 1);
+    document.getElementById(`${prefix}marks`).innerHTML = Array.from({ length: total }, (_, i) => {
+        const state = i < marks.length ? (marks[i] ? 'right' : 'wrong') : '';
+        return `<i class="${state}">${i === here ? art(currentUser ? currentUser.avatar : '🦊') : ''}<b>${state === 'right' ? '✓' : state ? '✗' : i + 1}</b></i>`;
+    }).join('');
+}
+
+function prizeIsShowing() {
+    return !document.getElementById('prize-popup').classList.contains('hidden');
+}
+
+function showStars(count) {
+    document.querySelectorAll('#stars-earned span').forEach((star, i) => {
+        star.classList.remove('active');
+        if (i < count) {
+            later(() => {
+                star.classList.add('active');
+                playSound('star');
+            }, (i + 1) * 400);
+        }
+    });
+}
+
+function prizeListHtml(list) {
+    return list.map(prize => `
+        <div class="prize-item">${art(prize.emoji)}<span>${getPrizeName(prize.nameKey)}</span></div>
+    `).join('');
+}
+
 // DOM Elements
 const screens = {
     login: document.getElementById('login-screen'),
@@ -1201,6 +1345,8 @@ function init() {
     updateSoundToggle();
     updateAllTranslations();
     updateHomeLangButtons();
+    renderArt();
+    renderScenery();
 }
 
 // Setup PIN input behavior for all PIN containers
@@ -1346,14 +1492,20 @@ function renderLanguageSelector() {
     [regLangSelector, editLangSelector].forEach(selector => {
         if (selector) {
             selector.innerHTML = `
-                <option value="sq" ${currentLanguage === 'sq' ? 'selected' : ''}>🇦🇱 Shqip</option>
-                <option value="en" ${currentLanguage === 'en' ? 'selected' : ''}>🇬🇧 English</option>
-                <option value="de" ${currentLanguage === 'de' ? 'selected' : ''}>🇩🇪 Deutsch</option>
+                <option value="sq" ${currentLanguage === 'sq' ? 'selected' : ''}>Shqip</option>
+                <option value="en" ${currentLanguage === 'en' ? 'selected' : ''}>English</option>
+                <option value="de" ${currentLanguage === 'de' ? 'selected' : ''}>Deutsch</option>
             `;
 
             // Add change listener to update UI when language is selected
             selector.addEventListener('change', (e) => {
                 setLanguage(e.target.value);
+                [['register-grade-grid', 'grade'], ['edit-grade-grid', 'edit-grade']].forEach(([id, name]) => {
+                    const checked = [...document.querySelectorAll(`input[name="${name}"]:checked`)].map(cb => cb.value);
+                    renderGradeCheckboxes(id, name);
+                    document.querySelectorAll(`input[name="${name}"]`).forEach(cb => cb.checked = checked.includes(cb.value));
+                });
+                renderManageUserList();
                 playSound('click');
             });
         }
@@ -1430,8 +1582,8 @@ function renderAvatarGrids() {
         const grid = document.getElementById(gridId);
         if (grid) {
             grid.innerHTML = avatars.map((avatar, i) => `
-                <button class="avatar-option${i === 0 ? ' selected' : ''}" data-avatar="${avatar}">
-                    ${avatar}
+                <button type="button" class="avatar-option${i === 0 ? ' selected' : ''}" data-avatar="${avatar}" aria-label="${i + 1}">
+                    ${art(avatar)}
                 </button>
             `).join('');
 
@@ -1447,25 +1599,29 @@ function renderAvatarGrids() {
     });
 }
 
+// [1,2,3,5] -> "1–3, 5"
+function gradeRange(grades) {
+    const runs = [];
+    grades.forEach(g => {
+        const last = runs[runs.length - 1];
+        if (last && g === last[1] + 1) last[1] = g; else runs.push([g, g]);
+    });
+    return runs.map(([a, b]) => a === b ? a : b === a + 1 ? `${a}, ${b}` : `${a}–${b}`).join(', ');
+}
+
 function renderUserProfiles() {
     const container = document.getElementById('user-profiles');
 
     if (users.length === 0) {
-        container.innerHTML = `
-            <div class="no-users-message">
-                <span class="big-emoji">👋</span>
-                <p>${t('noPlayersYet')}</p>
-            </div>
-        `;
+        container.innerHTML = '';
     } else {
         const gradeLabel = (grades) => grades.length > 1 ? t('grades') : t('grade');
         container.innerHTML = users.map(user => `
-            <div class="user-profile-card" data-user-id="${user.id}">
-                ${user.pinHash ? '<span class="profile-lock">🔒</span>' : ''}
-                <span class="user-avatar">${user.avatar}</span>
-                <span class="user-name">${user.name}</span>
-                <span class="user-grades">${gradeLabel(user.grades)}: ${user.grades.join(', ')}</span>
-            </div>
+            <button class="user-profile-card player" data-user-id="${user.id}">
+                ${art(user.avatar)}
+                <span class="player-name">${escapeHtml(user.name)}</span>
+                <span class="user-grades">${gradeLabel(user.grades)} ${gradeRange(user.grades)}${user.pinHash ? ' · PIN' : ''}</span>
+            </button>
         `).join('');
 
         // Add click handlers
@@ -1488,18 +1644,18 @@ function renderManageUserList() {
     const container = document.getElementById('manage-user-list');
 
     if (users.length === 0) {
-        container.innerHTML = `<p style="text-align: center; color: #666;">${t('noPlayersToManage')}</p>`;
+        container.innerHTML = `<p>${t('noPlayersToManage')}</p>`;
     } else {
         container.innerHTML = users.map(user => `
             <div class="manage-user-card" data-user-id="${user.id}">
-                <span class="user-avatar">${user.avatar}</span>
+                ${art(user.avatar)}
                 <div class="manage-user-info">
-                    <div class="user-name">${user.name}</div>
-                    <div class="user-details">${t('grades')}: ${user.grades.join(', ')} | ${t('games')}: ${user.stats.totalGames}</div>
+                    <div class="user-name">${escapeHtml(user.name)}</div>
+                    <div class="user-details">${t('grades')} ${gradeRange(user.grades)}, ${t('games')}: ${user.stats.totalGames}</div>
                 </div>
                 <div class="manage-user-actions">
-                    <button class="edit-btn" data-user-id="${user.id}" title="${t('editProfile')}">✏️</button>
-                    <button class="delete-btn" data-user-id="${user.id}" title="${t('deletePlayer')}">🗑️</button>
+                    <button class="edit-btn text-button" data-user-id="${user.id}">${t('editProfile')}</button>
+                    <button class="delete-btn text-button" data-user-id="${user.id}">${t('deletePlayer').replace('?', '')}</button>
                 </div>
             </div>
         `).join('');
@@ -1525,26 +1681,10 @@ function renderGradeButtons() {
     const container = document.getElementById('grade-buttons');
     if (!currentUser) return;
 
-    // Extended color palette for 13 grades
-    const colors = [
-        '#74b9ff', '#81ecec', '#ffeaa7', '#fab1a0', // Grades 1-4 (Elementary)
-        '#a29bfe', '#fd79a8', '#55efc4', '#fdcb6e', // Grades 5-8 (Middle)
-        '#e17055', '#00b894', '#6c5ce7', '#e84393', // Grades 9-12 (High)
-        '#00cec9'  // Grade 13 (Advanced)
-    ];
-    // Star progression by level
-    const stars = [
-        '⭐', '⭐⭐', '⭐⭐⭐', '⭐⭐⭐⭐', '⭐⭐⭐⭐⭐', // Grades 1-5
-        '🌟', '🌟🌟', '🌟🌟🌟', '🌟🌟🌟🌟', // Grades 6-9
-        '💫', '💫💫', '💫💫💫', '🏆' // Grades 10-13
-    ];
-
-    container.innerHTML = currentUser.grades.map((grade, i) => `
-        <button class="grade-btn" data-grade="${grade}" style="border-color: ${colors[grade-1] || '#5a7d95'}">
-            <span class="grade-number">${tNested('gradeOrdinal', grade)}</span>
-            <span class="grade-label">${t('grade')}</span>
+    container.innerHTML = currentUser.grades.map(grade => `
+        <button class="grade-btn" data-grade="${grade}">
+            <span class="grade-number">${grade}</span>
             <span class="grade-desc">${tNested('gradeDescriptions', grade)}</span>
-            <span class="grade-stars">${stars[grade-1] || '🏆'}</span>
         </button>
     `).join('');
 
@@ -1575,10 +1715,9 @@ function renderGradeCheckboxes(containerId, inputName) {
         group.grades.forEach(grade => {
             html += `
                 <label class="grade-checkbox">
-                    <input type="checkbox" name="${inputName}" value="${grade}">
+                    <input type="checkbox" name="${inputName}" value="${grade}" aria-label="${t('grade')} ${grade}">
                     <span class="grade-check-box">
-                        <span class="grade-num">${tNested('gradeOrdinal', grade)}</span>
-                        <span class="grade-text">${t('grade')}</span>
+                        ${grade}
                     </span>
                 </label>`;
         });
@@ -1659,6 +1798,7 @@ function setupEventListeners() {
     // Back buttons
     document.querySelectorAll('.back-btn').forEach(btn => {
         btn.addEventListener('click', () => {
+            runId++; // drop anything the game still had scheduled
             // Stop timer if going back from game
             if (gameState.timerInterval) {
                 clearInterval(gameState.timerInterval);
@@ -1673,8 +1813,18 @@ function setupEventListeners() {
     });
 
     // Results screen buttons
-    document.getElementById('play-again-btn').addEventListener('click', playAgain);
-    document.getElementById('change-mode-btn').addEventListener('click', () => showScreen('mode-screen'));
+    document.getElementById('play-again-btn').addEventListener('click', () => {
+        if (lastGame === 'power') startPowerGame(powerGameState.difficulty);
+        else playAgain();
+    });
+    document.getElementById('change-mode-btn').addEventListener('click', () => {
+        if (lastGame === 'power') {
+            showPowerPlayTab();
+            showScreen('power-screen');
+        } else {
+            showScreen('mode-screen');
+        }
+    });
     document.getElementById('home-btn').addEventListener('click', () => showScreen('welcome-screen'));
 
     // Sound toggle
@@ -1703,10 +1853,7 @@ function setupEventListeners() {
 
     // Start power game from learn section
     document.getElementById('start-power-game').addEventListener('click', () => {
-        document.querySelectorAll('.power-tab').forEach(t => t.classList.remove('active'));
-        document.querySelector('.power-tab[data-tab="play"]').classList.add('active');
-        document.querySelectorAll('.power-section').forEach(s => s.classList.remove('active'));
-        document.getElementById('power-play-section').classList.add('active');
+        showPowerPlayTab();
         playSound('click');
     });
 
@@ -1718,9 +1865,15 @@ function setupEventListeners() {
     });
 }
 
+function showPowerPlayTab() {
+    document.querySelectorAll('.power-tab').forEach(tab => tab.classList.toggle('active', tab.dataset.tab === 'play'));
+    document.querySelectorAll('.power-section').forEach(s => s.classList.toggle('active', s.id === 'power-play-section'));
+}
+
 // ===== User Actions =====
 function resetRegistrationForm() {
     document.getElementById('reg-name').value = '';
+    document.getElementById('reg-language').value = currentLanguage;
 
     // Render grade checkboxes dynamically
     renderGradeCheckboxes('register-grade-grid', 'grade');
@@ -1794,7 +1947,7 @@ function attemptLogin(userId) {
 function openPinModal(user) {
     pinLoginUserId = user.id;
 
-    document.getElementById('pin-modal-avatar').textContent = user.avatar;
+    document.getElementById('pin-modal-avatar').innerHTML = art(user.avatar);
     document.getElementById('pin-modal-name').textContent = user.name;
     document.getElementById('pin-error').classList.add('hidden');
 
@@ -1860,29 +2013,30 @@ function loginUser(userId) {
         setLanguage(user.language);
     }
 
-    // Update welcome screen
-    document.getElementById('welcome-avatar').textContent = user.avatar;
+    showScreen('welcome-screen');
+    playSound('click');
+}
+
+// Fill in the welcome page. Runs every time it is shown so the totals are current.
+function refreshWelcome() {
+    const user = currentUser;
+    document.getElementById('welcome-avatar').innerHTML = art(user.avatar);
     document.getElementById('welcome-name').textContent = user.name;
     document.getElementById('total-games').textContent = user.stats.totalGames;
     document.getElementById('total-score').textContent = user.stats.totalScore;
     document.getElementById('best-streak-stat').textContent = user.stats.bestStreak;
 
-    // Display collected prizes
-    const prizesSection = document.getElementById('welcome-prizes-section');
-    const prizesList = document.getElementById('welcome-prizes-list');
-
-    if (user.collectedPrizes && user.collectedPrizes.length > 0) {
-        prizesSection.classList.remove('hidden');
-        prizesList.innerHTML = user.collectedPrizes.map(prize =>
-            `<span class="welcome-prize-item" title="${getPrizeName(prize.nameKey)}">${prize.emoji}</span>`
-        ).join('');
-    } else {
-        prizesSection.classList.add('hidden');
-        prizesList.innerHTML = '';
-    }
-
-    showScreen('welcome-screen');
-    playSound('click');
+    // Group repeated prizes: one picture with a count
+    const counts = new Map();
+    (user.collectedPrizes || []).forEach(prize => {
+        const entry = counts.get(prize.nameKey) || { ...prize, count: 0 };
+        entry.count++;
+        counts.set(prize.nameKey, entry);
+    });
+    document.getElementById('welcome-prizes-section').classList.toggle('hidden', counts.size === 0);
+    document.getElementById('welcome-prizes-list').innerHTML = [...counts.values()].map(prize =>
+        `<span class="welcome-prize-item" title="${getPrizeName(prize.nameKey)}">${art(prize.emoji)}${prize.count > 1 ? ` × ${prize.count}` : ''}</span>`
+    ).join('');
 }
 
 function openEditScreen(userId) {
@@ -2000,7 +2154,7 @@ function confirmDelete() {
 
 function updatePlayerDisplays() {
     if (!currentUser) return;
-    const display = `${currentUser.avatar} ${currentUser.name}`;
+    const display = currentUser.name;
     document.getElementById('player-display').textContent = display;
     document.getElementById('mode-player-display').textContent = display;
 }
@@ -2012,7 +2166,14 @@ function selectGrade(grade) {
     playSound('click');
 }
 
+// Each game is played in the part of the landscape it sits in on the map
+const lands = {
+    bubble: 'sky', speed: 'sky', timed: 'sky', quiz: 'peaks', equation: 'peaks', geometryGame: 'peaks',
+    'fill-blank': 'field', order: 'field', word: 'field', match: 'sea', memory: 'sea', truefalse: 'sea'
+};
+
 function selectMode(mode) {
+    document.body.dataset.land = lands[mode];
     gameState.mode = mode;
     resetGameState();
     generateProblems();
@@ -2022,6 +2183,10 @@ function selectMode(mode) {
 }
 
 function resetGameState() {
+    runId++;
+    // Match and memory are a single round of pairs; everything else is ten questions
+    gameState.totalQuestions = { match: 5, memory: 6 }[gameState.mode] || 10;
+    gameState.marks = [];
     gameState.score = 0;
     gameState.streak = 0;
     gameState.bestStreak = 0;
@@ -2044,6 +2209,9 @@ function resetGameState() {
 }
 
 function showScreen(screenId) {
+    if (screenId === 'welcome-screen' && currentUser) refreshWelcome();
+    document.body.dataset.screen = screenId;
+    window.scrollTo(0, 0);
     Object.values(screens).forEach(screen => {
         if (screen) screen.classList.remove('active');
     });
@@ -2290,14 +2458,14 @@ function generatePercentageProblem(config) {
         const percent = randomInt(1, 10) * 10;
         const base = randomInt(2, 20) * 10;
         answer = (percent / 100) * base;
-        display = `${percent}% of ${base} = ?`;
+        display = t('percentOf', { percent, whole: base });
     } else {
         // 20 is what percent of 80?
         const percent = randomInt(1, 10) * 10;
         const whole = randomInt(2, 10) * 10;
         const part = (percent / 100) * whole;
         answer = percent;
-        display = `${part} is ?% of ${whole}`;
+        display = t('whatPercent', { part, whole });
     }
 
     return { display, answer, operation: 'percentages' };
@@ -2336,13 +2504,14 @@ function generateOrderOfOpsProblem() {
         { expr: (a, b, c) => `(${a} + ${b}) × ${c}`, calc: (a, b, c) => (a + b) * c },
         { expr: (a, b, c) => `${a} × (${b} + ${c})`, calc: (a, b, c) => a * (b + c) },
         { expr: (a, b, c) => `${a} + ${b} - ${c}`, calc: (a, b, c) => a + b - c },
-        { expr: (a, b, c) => `${a} × ${b} ÷ ${c}`, calc: (a, b, c) => Math.round((a * b) / c) }
+        { expr: (a, b, c) => `${a} × ${b} ÷ ${c}`, calc: (a, b, c) => a * b / c }
     ];
 
     const template = templates[randomInt(0, templates.length - 1)];
-    const a = randomInt(2, 10);
     const b = randomInt(2, 10);
     const c = randomInt(2, 5);
+    // The division template needs a multiple of c so the answer is a whole number
+    const a = template === templates[5] ? c * randomInt(1, 3) : randomInt(2, 10);
 
     return {
         display: template.expr(a, b, c) + ' = ?',
@@ -2415,14 +2584,14 @@ function generateExponentProblem(config) {
 }
 
 // ===== Grade 9-10: Algebra & Geometry =====
-function generateLinearEquationProblem() {
-    const m = randomInt(-5, 5);
+function generateLinearEquationProblem(only) {
+    const m = randomInt(1, 5) * (Math.random() > 0.5 ? 1 : -1); // never 0: x would be anything
     const b = randomInt(-10, 10);
     const x = randomInt(-5, 5);
     const y = m * x + b;
 
     const types = ['findY', 'findX'];
-    const type = types[randomInt(0, types.length - 1)];
+    const type = only || types[randomInt(0, types.length - 1)];
 
     const mStr = m === 1 ? '' : m === -1 ? '-' : m;
     const bStr = b >= 0 ? `+ ${b}` : `- ${Math.abs(b)}`;
@@ -2472,13 +2641,13 @@ function generateGeometryProblem(config) {
         const h = randomInt(3, 12);
         if (concept === 'area') {
             return {
-                display: `Rectangle: ${w} × ${h}, Area = ?`,
+                display: `${t('rectangle')}: ${w} × ${h}, ${t('area')} = ?`,
                 answer: w * h,
                 operation: 'geometry'
             };
         } else {
             return {
-                display: `Rectangle: ${w} × ${h}, Perimeter = ?`,
+                display: `${t('rectangle')}: ${w} × ${h}, ${t('perimeter')} = ?`,
                 answer: 2 * (w + h),
                 operation: 'geometry'
             };
@@ -2487,7 +2656,7 @@ function generateGeometryProblem(config) {
         const base = randomInt(4, 12);
         const height = randomInt(4, 12);
         return {
-            display: `Triangle: base=${base}, height=${height}, Area = ?`,
+            display: `${t('triangle')}: ${t('base')} = ${base}, ${t('height')} = ${height}, ${t('area')} = ?`,
             answer: (base * height) / 2,
             operation: 'geometry'
         };
@@ -2495,14 +2664,14 @@ function generateGeometryProblem(config) {
         const r = randomInt(2, 10);
         if (concept === 'area') {
             return {
-                display: `Circle: r=${r}, Area = ? (use π≈3.14)`,
+                display: `${t('circle')}: r = ${r}, π ≈ 3.14, ${t('area')} = ?`,
                 answer: Math.round(3.14 * r * r * 100) / 100,
                 operation: 'geometry',
                 tolerance: 1
             };
         } else {
             return {
-                display: `Circle: r=${r}, Circumference = ? (use π≈3.14)`,
+                display: `${t('circle')}: r = ${r}, π ≈ 3.14, ${t('circumference')} = ?`,
                 answer: Math.round(2 * 3.14 * r * 100) / 100,
                 operation: 'geometry',
                 tolerance: 1
@@ -2565,7 +2734,7 @@ function generateSequenceProblem() {
         const diff = randomInt(2, 5);
         const seq = [first, first + diff, first + 2*diff, first + 3*diff];
         return {
-            display: `${seq.join(', ')}, ? (find next)`,
+            display: `${seq.join(', ')}, ?`,
             answer: first + 4*diff,
             operation: 'sequences'
         };
@@ -2574,7 +2743,7 @@ function generateSequenceProblem() {
         const ratio = randomInt(2, 3);
         const seq = [first, first * ratio, first * ratio * ratio];
         return {
-            display: `${seq.join(', ')}, ? (find next)`,
+            display: `${seq.join(', ')}, ?`,
             answer: first * ratio * ratio * ratio,
             operation: 'sequences'
         };
@@ -2641,13 +2810,13 @@ function generateFunctionProblem(config) {
 
 // ===== Game Play =====
 function startGamePlay() {
-    document.getElementById('game-character-emoji').textContent = currentUser ? currentUser.avatar : '🦊';
+    document.getElementById('game-character-emoji').innerHTML = art(currentUser ? currentUser.avatar : '🦊');
     updateStats();
     updateProgress();
     updatePrizeCollection(); // Reset prize display
 
     // Reset timer color
-    document.getElementById('timer').style.color = '';
+    document.getElementById('timer').classList.remove('low');
 
     // Start timer
     gameState.timerInterval = setInterval(updateTimer, 1000);
@@ -2698,23 +2867,25 @@ function startGamePlay() {
 function updateStats() {
     document.getElementById('score').textContent = gameState.score;
     document.getElementById('streak').textContent = gameState.streak;
-    document.getElementById('lives').textContent = gameState.lives;
+    renderLives('lives', gameState.lives);
     document.getElementById('timer').textContent = gameState.timeLeft;
 }
 
 function updateProgress() {
-    const progress = (gameState.currentQuestion / gameState.totalQuestions) * 100;
-    document.getElementById('progress-fill').style.width = `${progress}%`;
+    const counted = !['match', 'memory', 'speed', 'timed'].includes(gameState.mode);
+    document.getElementById('progress').classList.toggle('hidden', !counted);
+    renderMarks('', gameState.marks, gameState.totalQuestions);
     document.getElementById('progress-text').textContent =
         t('questionOf', { current: gameState.currentQuestion + 1, total: gameState.totalQuestions });
 }
 
 function updateTimer() {
+    if (prizeIsShowing()) return; // the clock waits while a prize is on screen
     gameState.timeLeft--;
     document.getElementById('timer').textContent = gameState.timeLeft;
 
     if (gameState.timeLeft <= 10) {
-        document.getElementById('timer').style.color = '#e74c3c';
+        document.getElementById('timer').classList.add('low');
     }
 
     if (gameState.timeLeft <= 0) {
@@ -2727,60 +2898,64 @@ function updateSpeech(message) {
 }
 
 // ===== Fill the Blank Mode =====
-function renderFillBlank() {
-    const problem = gameState.problems[gameState.currentQuestion];
+// Shared by every game where the answer is typed
+function renderTyped(problem, onAnswer, before = '') {
+    const grade = gameState.grade;
+    // iPhone number pads have no minus or slash, so only use them where neither is needed
+    const keyboard = grade <= 3 ? 'numeric' : grade === 5 ? 'decimal' : 'text';
+    const input = `<input type="text" inputmode="${keyboard}" class="answer-input" id="answer-input" autocomplete="off" maxlength="10" aria-label="${t('checkAnswer')}">`;
     const gameArea = document.getElementById('game-area');
 
-    let html = '<div class="math-problem">';
-    const parts = problem.display.split('?');
-    html += `<span>${parts[0]}</span>`;
-    html += `<input type="number" class="blank-input" id="answer-input" autofocus>`;
-    if (parts[1]) {
-        html += `<span>${parts[1]}</span>`;
-    }
-    html += '</div>';
-    html += `<button class="big-button" id="submit-answer">${t('checkAnswer')} ✓</button>`;
+    gameArea.innerHTML = `
+        <form class="typed">
+            ${before}
+            ${sumHtml(problem.display, input)}
+            <button type="submit" class="big-button">${t('checkAnswer')}</button>
+        </form>`;
+    const field = document.getElementById('answer-input');
+    field.focus({ preventScroll: true });
+    gameArea.querySelector('form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const value = parseAnswer(field.value);
+        if (field.disabled || Number.isNaN(value)) return;
 
-    gameArea.innerHTML = html;
-
-    const input = document.getElementById('answer-input');
-    const submitBtn = document.getElementById('submit-answer');
-
-    input.focus();
-    input.addEventListener('keypress', (e) => {
-        if (e.key === 'Enter') checkFillBlankAnswer();
+        const correct = isRightAnswer(problem, field.value);
+        field.classList.add(correct ? 'correct' : 'incorrect');
+        field.disabled = true;
+        onAnswer(correct);
     });
-    submitBtn.addEventListener('click', checkFillBlankAnswer);
 }
 
-function checkFillBlankAnswer() {
-    const input = document.getElementById('answer-input');
-    const userAnswer = input.value.trim();
+// "12,5" and "12.5" both work, and fractions read as their value
+function parseAnswer(raw) {
+    const text = String(raw).trim().replace(/\s/g, '').replace(',', '.').replace('−', '-');
+    const fraction = text.match(/^(-?\d+)\/(\d+)$/);
+    if (fraction) return Number(fraction[2]) ? fraction[1] / fraction[2] : NaN;
+    return /^-?(\d+\.?\d*|\.\d+)$/.test(text) ? parseFloat(text) : NaN;
+}
+
+function isRightAnswer(problem, raw) {
+    const value = parseAnswer(raw);
+    // "1/2 = ?" wants a different way of writing it, not the same fraction again
+    if (problem.type === 'equivalent' && problem.display.startsWith(String(raw).trim() + ' ')) return false;
+    return (problem.acceptedAnswers || [problem.answer]).some(answer =>
+        Math.abs(value - parseAnswer(answer)) <= (problem.tolerance || 0.001));
+}
+
+function renderFillBlank() {
     const problem = gameState.problems[gameState.currentQuestion];
-
-    if (userAnswer === '') return;
-
-    const isCorrect = parseInt(userAnswer) === problem.answer || userAnswer === String(problem.answer);
-
-    input.classList.add(isCorrect ? 'correct' : 'incorrect');
-    input.disabled = true;
-
-    handleAnswer(isCorrect, problem.answer);
+    renderTyped(problem, correct => handleAnswer(correct, problem.answer));
 }
+
 
 // ===== Quiz Mode =====
 function renderQuiz() {
     const problem = gameState.problems[gameState.currentQuestion];
     const gameArea = document.getElementById('game-area');
 
-    let options;
-    if (problem.options) {
-        options = problem.options;
-    } else {
-        options = generateOptions(problem.answer);
-    }
+    const options = generateOptions(problem);
 
-    let html = `<div class="math-problem"><span>${problem.display}</span></div>`;
+    let html = sumHtml(problem.display);
     html += '<div class="quiz-options">';
 
     options.forEach(opt => {
@@ -2790,28 +2965,34 @@ function renderQuiz() {
     html += '</div>';
 
     gameArea.innerHTML = html;
-
     document.querySelectorAll('.quiz-option').forEach(btn => {
         btn.addEventListener('click', () => checkQuizAnswer(btn, problem.answer));
     });
 }
 
-function generateOptions(correctAnswer) {
-    const options = [correctAnswer];
-    const isNumber = typeof correctAnswer === 'number';
+// Four choices, only one of them right
+function generateOptions(problem) {
+    if (problem.options) return problem.options;
+
+    const answer = problem.answer;
+    const options = [answer];
+    const add = option => {
+        if (!options.some(o => parseAnswer(o) === parseAnswer(option)) && !(problem.acceptedAnswers || []).includes(option)) {
+            options.push(option);
+        }
+    };
+    const places = (String(answer).split('.')[1] || '').length;
 
     while (options.length < 4) {
-        let wrong;
-        if (isNumber) {
-            const offset = randomInt(-5, 5);
-            wrong = correctAnswer + offset;
-            if (wrong < 0) wrong = correctAnswer + Math.abs(offset);
+        if (typeof answer === 'string') {
+            const den = answer.split('/')[1];
+            add(`${randomInt(1, Number(den) + 3)}/${den}`);
+        } else if (problem.operation === 'trigonometry') {
+            add([0, 0.5, 0.58, 0.71, 0.87, 1, 1.73][randomInt(0, 6)]);
         } else {
-            wrong = `${randomInt(1, 5)}/${randomInt(2, 8)}`;
-        }
-
-        if (!options.includes(wrong) && wrong !== 0) {
-            options.push(wrong);
+            const step = places && Math.random() > 0.5 ? Math.pow(10, -places) : 1;
+            const wrong = Number((answer + randomInt(-5, 5) * step).toFixed(places));
+            if (answer < 0 || wrong >= 0) add(wrong);
         }
     }
 
@@ -2842,11 +3023,13 @@ function renderMatch() {
 
     // Select 5 problems with unique answers to avoid matching confusion
     const usedAnswers = new Set();
+    const usedDisplays = new Set();
     const matchProblems = [];
 
     for (const problem of gameState.problems) {
         const answerKey = String(problem.answer);
-        if (!usedAnswers.has(answerKey) && matchProblems.length < 5) {
+        if (!usedAnswers.has(answerKey) && !usedDisplays.has(problem.display) && matchProblems.length < 5) {
+            usedDisplays.add(problem.display);
             usedAnswers.add(answerKey);
             matchProblems.push(problem);
         }
@@ -2858,7 +3041,8 @@ function renderMatch() {
         const operation = config.operations[Math.floor(Math.random() * config.operations.length)];
         const newProblem = generateProblem(operation, config);
         const answerKey = String(newProblem.answer);
-        if (!usedAnswers.has(answerKey)) {
+        if (!usedAnswers.has(answerKey) && !usedDisplays.has(newProblem.display)) {
+            usedDisplays.add(newProblem.display);
             usedAnswers.add(answerKey);
             matchProblems.push(newProblem);
         }
@@ -2884,10 +3068,10 @@ function renderMatch() {
     html += '<div class="match-grid">';
     html += '<div class="match-col match-problems">';
     problems.forEach(p => {
-        html += `<div class="match-item match-problem" data-id="${p.id}">
+        html += `<button class="match-item match-problem" data-id="${p.id}">
             <span class="match-text">${p.display}</span>
             <span class="match-dot"></span>
-        </div>`;
+        </button>`;
     });
     html += '</div>';
 
@@ -2897,10 +3081,10 @@ function renderMatch() {
     // Answers column
     html += '<div class="match-col match-answers">';
     shuffledAnswers.forEach(a => {
-        html += `<div class="match-item match-answer" data-id="${a.id}">
+        html += `<button class="match-item match-answer" data-id="${a.id}">
             <span class="match-dot"></span>
             <span class="match-text">${a.value}</span>
-        </div>`;
+        </button>`;
     });
     html += '</div>';
     html += '</div></div>';
@@ -2919,7 +3103,7 @@ function renderMatch() {
 }
 
 function selectMatchProblem(el) {
-    if (el.classList.contains('matched')) return;
+    if (el.classList.contains('matched') || gameState.lives <= 0) return;
 
     document.querySelectorAll('.match-problem').forEach(p => p.classList.remove('selected'));
     el.classList.add('selected');
@@ -2930,7 +3114,7 @@ function selectMatchProblem(el) {
 }
 
 function selectMatchAnswer(el) {
-    if (el.classList.contains('matched')) return;
+    if (el.classList.contains('matched') || gameState.lives <= 0) return;
 
     document.querySelectorAll('.match-answer').forEach(a => a.classList.remove('selected'));
     el.classList.add('selected');
@@ -2966,7 +3150,7 @@ function checkMatch() {
 
         if (matched.length === 5) {
             gameState.score += 50;
-            setTimeout(() => endGame(), 1000);
+            later(() => endGame(), 1000);
         }
     } else {
         selectedProblem.classList.add('wrong');
@@ -2983,7 +3167,7 @@ function checkMatch() {
         updateSpeech(getSpeech('incorrect'));
 
         if (gameState.lives <= 0) {
-            setTimeout(() => endGame(), 500);
+            later(() => endGame(), 500);
         }
     }
 
@@ -3031,11 +3215,10 @@ function renderBubble() {
     const problem = gameState.problems[gameState.currentQuestion];
     const gameArea = document.getElementById('game-area');
 
-    const options = generateOptions(problem.answer);
-    const colors = ['#e74c3c', '#3498db', '#2ecc71', '#9b59b6', '#f39c12', '#1abc9c'];
+    const options = generateOptions(problem);
 
     let html = '<div class="bubble-game-wrapper">';
-    html += `<div class="bubble-question">${problem.display}</div>`;
+    html += sumHtml(problem.display);
     html += '<div class="bubble-container" id="bubble-container"></div>';
     html += '</div>';
 
@@ -3055,20 +3238,18 @@ function renderBubble() {
     shuffledIndices.forEach((optIndex, i) => {
         const opt = options[optIndex];
         setTimeout(() => {
-            const bubble = document.createElement('div');
+            const bubble = document.createElement('button');
             bubble.className = 'bubble';
             bubble.dataset.answer = opt;
             bubble.textContent = opt;
-            bubble.style.backgroundColor = colors[i % colors.length];
 
             // Spread bubbles evenly with some randomness
             const basePos = (i * spacing) + 10;
-            const randomOffset = randomInt(-15, 15);
+            const randomOffset = randomInt(-5, 5);
             bubble.style.left = `${Math.max(10, Math.min(basePos + randomOffset, containerWidth))}px`;
 
-            // Slower animation: 7-10 seconds instead of 3-5
-            bubble.style.animationDelay = `${i * 0.8}s`;
-            bubble.style.animationDuration = `${randomInt(7, 10)}s`;
+            // All rise at the same speed, so they never catch each other up
+            bubble.style.animationDelay = `${i * 1.2}s`;
 
             bubble.addEventListener('click', () => popBubble(bubble, problem.answer));
 
@@ -3078,13 +3259,17 @@ function renderBubble() {
 }
 
 function popBubble(bubble, correctAnswer) {
+    // One right answer per question, and no popping once it is found
+    const container = bubble.parentElement;
+    if (container.dataset.done || gameState.lives <= 0 || bubble.classList.contains('pop')) return;
     const userAnswer = bubble.dataset.answer;
     const isCorrect = userAnswer == correctAnswer || userAnswer === String(correctAnswer);
 
+    if (isCorrect) container.dataset.done = 'true';
     bubble.classList.add('pop');
     playSound(isCorrect ? 'pop' : 'wrong');
 
-    setTimeout(() => {
+    later(() => {
         bubble.remove();
 
         if (isCorrect) {
@@ -3105,38 +3290,11 @@ function popBubble(bubble, correctAnswer) {
 // ===== Speed Challenge Mode =====
 function renderSpeedChallenge() {
     const problem = gameState.problems[gameState.currentQuestion];
-    const gameArea = document.getElementById('game-area');
-
-    let html = '<div class="speed-challenge">';
-    html += '<div class="speed-score-display">';
-    html += `<span class="speed-answered">${t('questionsAnswered')}: <strong id="speed-count">${gameState.correctAnswers}</strong></span>`;
-    html += '</div>';
-    html += `<div class="math-problem speed-problem"><span>${problem.display}</span></div>`;
-    html += `<input type="number" class="blank-input speed-input" id="speed-input" autofocus>`;
-    html += `<button class="big-button" id="speed-submit">${t('checkAnswer')} ⚡</button>`;
-    html += '</div>';
-
-    gameArea.innerHTML = html;
-
-    const input = document.getElementById('speed-input');
-    const submitBtn = document.getElementById('speed-submit');
-
-    input.focus();
-    input.addEventListener('keypress', (e) => {
-        if (e.key === 'Enter') checkSpeedAnswer();
-    });
-    submitBtn.addEventListener('click', checkSpeedAnswer);
+    const count = `<p class="solved-count">${t('questionsAnswered')}: <strong>${gameState.correctAnswers}</strong></p>`;
+    renderTyped(problem, checkSpeedAnswer, count);
 }
 
-function checkSpeedAnswer() {
-    const input = document.getElementById('speed-input');
-    const userAnswer = input.value.trim();
-    const problem = gameState.problems[gameState.currentQuestion];
-
-    if (userAnswer === '') return;
-
-    const isCorrect = parseInt(userAnswer) === problem.answer || userAnswer === String(problem.answer);
-
+function checkSpeedAnswer(isCorrect) {
     if (isCorrect) {
         gameState.score += 15;
         gameState.streak++;
@@ -3174,7 +3332,7 @@ function checkSpeedAnswer() {
         return;
     }
 
-    nextSpeedQuestion();
+    later(nextSpeedQuestion, isCorrect ? 250 : 900);
 }
 
 function nextSpeedQuestion() {
@@ -3187,7 +3345,6 @@ function nextSpeedQuestion() {
             const operation = config.operations[Math.floor(Math.random() * config.operations.length)];
             gameState.problems.push(generateProblem(operation, config));
         }
-        gameState.totalQuestions = gameState.problems.length;
     }
 
     updateProgress();
@@ -3202,13 +3359,15 @@ function renderMemoryMatch() {
     // Generate 6 unique problem-answer pairs for 12 cards
     const memoryPairs = [];
     const usedAnswers = new Set();
+    const usedDisplays = new Set();
 
     while (memoryPairs.length < 6) {
         const operation = config.operations[Math.floor(Math.random() * config.operations.length)];
         const problem = generateProblem(operation, config);
         const answerKey = String(problem.answer);
 
-        if (!usedAnswers.has(answerKey) && problem.operation !== 'fractions') {
+        if (!usedAnswers.has(answerKey) && !usedDisplays.has(problem.display) && problem.operation !== 'fractions') {
+            usedDisplays.add(problem.display);
             usedAnswers.add(answerKey);
             memoryPairs.push({
                 problem: problem.display.replace(' = ?', ''),
@@ -3232,12 +3391,12 @@ function renderMemoryMatch() {
     html += '<div class="memory-grid">';
 
     cards.forEach((card, index) => {
-        html += `<div class="memory-card" data-index="${index}" data-pair-id="${card.pairId}" data-type="${card.type}">
-            <div class="memory-card-inner">
-                <div class="memory-card-front">❓</div>
-                <div class="memory-card-back">${card.content}</div>
-            </div>
-        </div>`;
+        html += `<button class="memory-card" data-index="${index}" data-pair-id="${card.pairId}" data-type="${card.type}" aria-label="${index + 1}">
+            <span class="memory-card-inner">
+                <span class="memory-card-front"></span>
+                <span class="memory-card-back"><span>${card.content}</span></span>
+            </span>
+        </button>`;
     });
 
     html += '</div></div>';
@@ -3259,10 +3418,11 @@ function renderMemoryMatch() {
 }
 
 function flipMemoryCard(card) {
-    if (!gameState.memoryState.canFlip) return;
+    if (!gameState.memoryState.canFlip || gameState.lives <= 0) return;
     if (card.classList.contains('flipped') || card.classList.contains('matched')) return;
 
     card.classList.add('flipped');
+    card.setAttribute('aria-label', card.querySelector('.memory-card-back').textContent);
     gameState.memoryState.flippedCards.push(card);
     playSound('click');
 
@@ -3282,7 +3442,12 @@ function checkMemoryMatch() {
     // Match if same pairId but different types (problem matches answer)
     const isMatch = pairId1 === pairId2 && type1 !== type2;
 
-    setTimeout(() => {
+    // Turning over a card for the first time is a look, not a mistake:
+    // a life is only lost when both cards had been seen before
+    const bothSeen = Boolean(card1.dataset.seen && card2.dataset.seen);
+    card1.dataset.seen = card2.dataset.seen = 'true';
+
+    later(() => {
         if (isMatch) {
             card1.classList.add('matched');
             card2.classList.add('matched');
@@ -3307,19 +3472,21 @@ function checkMemoryMatch() {
             // Check if game is complete
             if (gameState.memoryState.matchedPairs === gameState.memoryState.totalPairs) {
                 gameState.score += 100; // Completion bonus
-                setTimeout(() => endGame(), 1000);
+                later(() => endGame(), 1000);
             }
         } else {
             card1.classList.remove('flipped');
             card2.classList.remove('flipped');
+            card1.setAttribute('aria-label', Number(card1.dataset.index) + 1);
+            card2.setAttribute('aria-label', Number(card2.dataset.index) + 1);
             gameState.streak = 0;
             gameState.lastPrizeStreak = 0;
-            gameState.lives--;
+            if (bothSeen) gameState.lives--;
             playSound('wrong');
             updateSpeech(getSpeech('incorrect'));
 
             if (gameState.lives <= 0) {
-                setTimeout(() => endGame(), 500);
+                later(() => endGame(), 500);
             }
         }
 
@@ -3380,10 +3547,10 @@ function renderNumberOrder() {
 }
 
 function selectOrderNumber(btn) {
-    const value = parseInt(btn.dataset.value);
+    const value = Number(btn.dataset.value);
     const position = gameState.orderState.currentOrder.length;
 
-    if (position >= 5) return;
+    if (position >= 5 || gameState.lives <= 0) return;
 
     const expectedValue = gameState.orderState.correctOrder[position];
 
@@ -3418,10 +3585,11 @@ function selectOrderNumber(btn) {
         // Check if complete
         if (gameState.orderState.currentOrder.length === 5) {
             gameState.correctAnswers++;
+            gameState.marks.push(true);
             gameState.score += 50; // Completion bonus
             updateSpeech(getSpeech('correct'));
 
-            setTimeout(() => {
+            later(() => {
                 gameState.currentQuestion++;
                 if (gameState.currentQuestion >= gameState.totalQuestions) {
                     endGame();
@@ -3444,7 +3612,7 @@ function selectOrderNumber(btn) {
         updateStats();
 
         if (gameState.lives <= 0) {
-            setTimeout(() => endGame(), 500);
+            later(() => endGame(), 500);
         }
     }
 }
@@ -3465,13 +3633,14 @@ function renderTrueFalse() {
     if (showCorrect) {
         displayedAnswer = problem.answer;
     } else {
-        // Generate a wrong answer
-        const offset = randomInt(1, 5) * (Math.random() > 0.5 ? 1 : -1);
-        displayedAnswer = problem.answer + offset;
-        if (displayedAnswer < 0) displayedAnswer = problem.answer + Math.abs(offset);
+        // One of the wrong choices the quiz would offer
+        displayedAnswer = generateOptions(problem).find(option => option !== problem.answer);
     }
 
-    const equation = problem.display.replace('?', displayedAnswer);
+    // Equations such as "x + 5 = 12" have no "?", so state the value of x
+    const equation = problem.display.includes('?')
+        ? problem.display.replace('?', displayedAnswer)
+        : `${problem.display}, x = ${displayedAnswer}`;
 
     gameState.trueFalseState = {
         isTrue: showCorrect,
@@ -3479,15 +3648,14 @@ function renderTrueFalse() {
     };
 
     let html = '<div class="true-false-game">';
-    html += `<div class="tf-equation">${equation}</div>`;
+    html += sumHtml(equation);
     html += '<div class="tf-buttons">';
-    html += `<button class="tf-btn tf-true" data-answer="true">✓ ${t('true')}</button>`;
-    html += `<button class="tf-btn tf-false" data-answer="false">✗ ${t('false')}</button>`;
+    html += `<button class="tf-btn tf-true" data-answer="true">${t('true')}</button>`;
+    html += `<button class="tf-btn tf-false" data-answer="false">${t('false')}</button>`;
     html += '</div>';
     html += '</div>';
 
     gameArea.innerHTML = html;
-
     document.querySelectorAll('.tf-btn').forEach(btn => {
         btn.addEventListener('click', () => checkTrueFalse(btn));
     });
@@ -3498,6 +3666,8 @@ function checkTrueFalse(btn) {
     const isCorrect = userAnswer === gameState.trueFalseState.isTrue;
 
     document.querySelectorAll('.tf-btn').forEach(b => b.disabled = true);
+    gameState.marks.push(isCorrect);
+    renderMarks('', gameState.marks, gameState.totalQuestions);
 
     if (isCorrect) {
         btn.classList.add('correct');
@@ -3537,11 +3707,11 @@ function checkTrueFalse(btn) {
     updateStats();
 
     if (gameState.lives <= 0) {
-        setTimeout(() => endGame(), 1000);
+        later(() => endGame(), 1000);
         return;
     }
 
-    setTimeout(() => {
+    later(() => {
         proceedToNextTrueFalse();
     }, 1200);
 }
@@ -3559,83 +3729,29 @@ function proceedToNextTrueFalse() {
 
 // ===== Timed Challenge Mode =====
 function renderTimedChallenge() {
-    const gameArea = document.getElementById('game-area');
-    gameState.timedScore = 0;
-
-    let html = '<div class="timed-challenge">';
-    html += '<div class="timed-header">';
-    html += `<div class="timed-score-display">${t('score')}: <span id="timed-score">0</span></div>`;
-    html += '</div>';
-    html += '<div class="timed-problem" id="timed-problem"></div>';
-    html += '<div class="timed-input-area">';
-    html += '<input type="number" class="timed-input" id="timed-input" inputmode="numeric">';
-    html += `<button class="big-button" id="timed-submit">${t('checkAnswer')}</button>`;
-    html += '</div>';
-    html += '</div>';
-
-    gameArea.innerHTML = html;
-
-    nextTimedQuestion();
-
-    document.getElementById('timed-input').addEventListener('keypress', (e) => {
-        if (e.key === 'Enter') checkTimedAnswer();
-    });
-    document.getElementById('timed-submit').addEventListener('click', checkTimedAnswer);
-    document.getElementById('timed-input').focus();
-}
-
-function nextTimedQuestion() {
     const config = gradeConfig[gameState.grade];
     const basicOps = config.operations.filter(op => ['addition', 'subtraction', 'multiplication', 'division'].includes(op));
-    const operation = basicOps.length > 0 ? basicOps[randomInt(0, basicOps.length - 1)] : 'addition';
+    // The upper grades have no plain arithmetic of their own, so borrow grade 5's
+    const problem = basicOps.length > 0
+        ? generateProblem(basicOps[randomInt(0, basicOps.length - 1)], config)
+        : generateProblem('addition', gradeConfig[5]);
+    const count = `<p class="solved-count">${t('questionsAnswered')}: <strong>${gameState.correctAnswers}</strong></p>`;
 
-    gameState.currentTimedProblem = generateProblem(operation, config);
-
-    const problemDiv = document.getElementById('timed-problem');
-    problemDiv.innerHTML = `<span class="problem-text">${gameState.currentTimedProblem.display}</span>`;
-    problemDiv.classList.add('new-problem');
-    setTimeout(() => problemDiv.classList.remove('new-problem'), 300);
-
-    const input = document.getElementById('timed-input');
-    if (input) {
-        input.value = '';
-        input.focus();
-    }
-}
-
-function checkTimedAnswer() {
-    const input = document.getElementById('timed-input');
-    const userAnswer = parseFloat(input.value);
-    const problem = gameState.currentTimedProblem;
-
-    if (isNaN(userAnswer)) return;
-
-    const isCorrect = Math.abs(userAnswer - problem.answer) < 0.01;
-
-    if (isCorrect) {
-        gameState.timedScore++;
-        document.getElementById('timed-score').textContent = gameState.timedScore;
-        gameState.score += 10;
-        gameState.streak++;
-        gameState.correctAnswers++;
-        playSound('correct');
-
-        input.classList.add('correct-flash');
-        setTimeout(() => input.classList.remove('correct-flash'), 200);
-
-        nextTimedQuestion();
-    } else {
-        gameState.streak = 0;
-        playSound('wrong');
-
-        input.classList.add('wrong-flash');
-        setTimeout(() => {
-            input.classList.remove('wrong-flash');
-            input.value = '';
-        }, 300);
-    }
-
-    updateStats();
+    renderTyped(problem, correct => {
+        if (correct) {
+            gameState.score += 10;
+            gameState.streak++;
+            gameState.correctAnswers++;
+            gameState.bestStreak = Math.max(gameState.bestStreak, gameState.streak);
+            playSound('correct');
+        } else {
+            gameState.streak = 0;
+            playSound('wrong');
+            showFeedback(false, problem.answer);
+        }
+        updateStats();
+        later(renderTimedChallenge, correct ? 250 : 900);
+    }, count);
 }
 
 // ===== Word Problems Mode =====
@@ -3648,25 +3764,9 @@ const wpCalcs = {
 };
 
 function renderWordProblems() {
-    const gameArea = document.getElementById('game-area');
     const problem = generateWordProblem();
     gameState.problems[gameState.currentQuestion] = problem;
-
-    let html = '<div class="word-problem">';
-    html += `<div class="word-problem-text">${problem.display}</div>`;
-    html += '<div class="word-problem-input">';
-    html += '<input type="number" class="word-input" id="word-input" inputmode="numeric">';
-    html += `<button class="big-button" id="word-submit">${t('checkAnswer')}</button>`;
-    html += '</div>';
-    html += '</div>';
-
-    gameArea.innerHTML = html;
-
-    document.getElementById('word-input').addEventListener('keypress', (e) => {
-        if (e.key === 'Enter') checkWordAnswer();
-    });
-    document.getElementById('word-submit').addEventListener('click', checkWordAnswer);
-    document.getElementById('word-input').focus();
+    renderTyped(problem, correct => handleAnswer(correct, problem.answer));
 }
 
 function generateWordProblem() {
@@ -3713,30 +3813,16 @@ function generateWordProblem() {
     return { display, answer, operation: 'word' };
 }
 
-function checkWordAnswer() {
-    const input = document.getElementById('word-input');
-    const userAnswer = parseFloat(input.value);
-    const problem = gameState.problems[gameState.currentQuestion];
-
-    if (isNaN(userAnswer)) return;
-
-    const isCorrect = Math.abs(userAnswer - problem.answer) < 0.01;
-    input.classList.add(isCorrect ? 'correct' : 'incorrect');
-    input.disabled = true;
-
-    handleAnswer(isCorrect, problem.answer);
-}
 
 // ===== Equation Solver Mode =====
 function renderEquationSolver() {
-    const gameArea = document.getElementById('game-area');
     const config = gradeConfig[gameState.grade];
 
     let problem;
     if (config.prealgebra) {
         problem = generatePreAlgebraProblem(config);
     } else if (config.linearEquations) {
-        problem = generateLinearEquationProblem();
+        problem = generateLinearEquationProblem('findX');
     } else {
         // Fallback to simple algebra for lower grades
         const x = randomInt(1, 15);
@@ -3745,68 +3831,15 @@ function renderEquationSolver() {
     }
 
     gameState.problems[gameState.currentQuestion] = problem;
-
-    let html = '<div class="equation-solver">';
-    html += `<div class="equation-display">${problem.display}</div>`;
-    html += '<div class="equation-input-area">';
-    html += '<span class="var-label">x = </span>';
-    html += '<input type="number" class="equation-input" id="equation-input" inputmode="numeric" step="any">';
-    html += '</div>';
-    html += `<button class="big-button" id="equation-submit">${t('checkAnswer')}</button>`;
-    html += '</div>';
-
-    gameArea.innerHTML = html;
-
-    document.getElementById('equation-input').addEventListener('keypress', (e) => {
-        if (e.key === 'Enter') checkEquationAnswer();
-    });
-    document.getElementById('equation-submit').addEventListener('click', checkEquationAnswer);
-    document.getElementById('equation-input').focus();
-}
-
-function checkEquationAnswer() {
-    const input = document.getElementById('equation-input');
-    const userAnswer = parseFloat(input.value);
-    const problem = gameState.problems[gameState.currentQuestion];
-
-    if (isNaN(userAnswer)) return;
-
-    let isCorrect;
-    if (problem.acceptedAnswers) {
-        isCorrect = problem.acceptedAnswers.includes(userAnswer);
-    } else {
-        isCorrect = Math.abs(userAnswer - problem.answer) < 0.01;
-    }
-
-    input.classList.add(isCorrect ? 'correct' : 'incorrect');
-    input.disabled = true;
-
-    handleAnswer(isCorrect, problem.answer);
+    renderTyped(problem, correct => handleAnswer(correct, problem.answer));
 }
 
 // ===== Geometry Game Mode =====
 function renderGeometryGame() {
-    const gameArea = document.getElementById('game-area');
     const config = gradeConfig[gameState.grade];
-
     const problem = config.geometry ? generateGeometryProblem(config) : generateSimpleGeometryProblem();
     gameState.problems[gameState.currentQuestion] = problem;
-
-    let html = '<div class="geometry-game">';
-    html += `<div class="geometry-question">${problem.display}</div>`;
-    html += '<div class="geometry-input-area">';
-    html += '<input type="number" class="geometry-input" id="geometry-input" inputmode="decimal" step="any">';
-    html += `<button class="big-button" id="geometry-submit">${t('checkAnswer')}</button>`;
-    html += '</div>';
-    html += '</div>';
-
-    gameArea.innerHTML = html;
-
-    document.getElementById('geometry-input').addEventListener('keypress', (e) => {
-        if (e.key === 'Enter') checkGeometryAnswer();
-    });
-    document.getElementById('geometry-submit').addEventListener('click', checkGeometryAnswer);
-    document.getElementById('geometry-input').focus();
+    renderTyped(problem, correct => handleAnswer(correct, problem.answer));
 }
 
 function generateSimpleGeometryProblem() {
@@ -3829,31 +3862,18 @@ function generateSimpleGeometryProblem() {
         const baseLabel = t('base');
         const heightLabel = t('height');
         return {
-            display: `${shapeName}: ${baseLabel}=${base}, ${heightLabel}=${heightVal}, ${areaLabel} = ?`,
+            display: `${shapeName}: ${baseLabel} = ${base}, ${heightLabel} = ${heightVal}, ${areaLabel} = ?`,
             answer: (base * heightVal) / 2,
             operation: 'geometry'
         };
     }
 }
 
-function checkGeometryAnswer() {
-    const input = document.getElementById('geometry-input');
-    const userAnswer = parseFloat(input.value);
-    const problem = gameState.problems[gameState.currentQuestion];
-
-    if (isNaN(userAnswer)) return;
-
-    const tolerance = problem.tolerance || 0.5;
-    const isCorrect = Math.abs(userAnswer - problem.answer) <= tolerance;
-
-    input.classList.add(isCorrect ? 'correct' : 'incorrect');
-    input.disabled = true;
-
-    handleAnswer(isCorrect, problem.answer);
-}
 
 // ===== Answer Handling =====
 function handleAnswer(isCorrect, correctAnswer) {
+    gameState.marks.push(isCorrect);
+    renderMarks('', gameState.marks, gameState.totalQuestions);
     let prizeWon = null;
 
     if (isCorrect) {
@@ -3893,7 +3913,7 @@ function handleAnswer(isCorrect, correctAnswer) {
     updateStats();
 
     if (gameState.lives <= 0) {
-        setTimeout(() => endGame(), 1500);
+        later(() => endGame(), 1500);
         return;
     }
 
@@ -3903,7 +3923,7 @@ function handleAnswer(isCorrect, correctAnswer) {
             proceedToNextQuestion();
         });
     } else {
-        setTimeout(() => {
+        later(() => {
             proceedToNextQuestion();
         }, 1500);
     }
@@ -3926,6 +3946,15 @@ function proceedToNextQuestion() {
             case 'bubble':
                 renderBubble();
                 break;
+            case 'word':
+                renderWordProblems();
+                break;
+            case 'equation':
+                renderEquationSolver();
+                break;
+            case 'geometryGame':
+                renderGeometryGame();
+                break;
         }
     }
 }
@@ -3946,11 +3975,7 @@ function updatePrizeCollection() {
 
     if (gameState.prizes.length > 0) {
         prizeCollection.classList.remove('hidden');
-        collectedPrizes.innerHTML = gameState.prizes.map((prize, i) => `
-            <span class="collected-prize-item" style="animation-delay: ${i * 0.1}s" title="${getPrizeName(prize.nameKey)}">
-                ${prize.emoji}
-            </span>
-        `).join('');
+        collectedPrizes.innerHTML = gameState.prizes.map(prize => art(prize.emoji)).join('');
     } else {
         prizeCollection.classList.add('hidden');
         collectedPrizes.innerHTML = '';
@@ -3964,50 +3989,39 @@ function showPrize(prize, callback) {
     const prizePoints = document.getElementById('prize-points');
     const prizeStreakMsg = document.getElementById('prize-streak-msg');
 
-    prizeEmoji.textContent = prize.emoji;
+    prizeEmoji.innerHTML = art(prize.emoji);
     prizeName.textContent = getPrizeName(prize.nameKey);
     prizePoints.textContent = t('bonusPoints', { points: prize.points });
-    prizeStreakMsg.textContent = `🔥 ${t('inARow', { count: gameState.streak })} 🔥`;
+    prizeStreakMsg.textContent = t('inARow', { count: gameState.streak });
 
     prizePopup.classList.remove('hidden');
-    prizePopup.classList.add('show');
+    const run = runId;
     playSound('prize');
 
     // Auto-close after 2.5 seconds
     setTimeout(() => {
-        prizePopup.classList.remove('show');
         prizePopup.classList.add('hidden');
-        if (callback) callback();
+        if (callback && run === runId) callback();
     }, 2500);
 }
 
 function showFeedback(isCorrect, correctAnswer = null) {
     const feedback = document.getElementById('feedback');
-    const emoji = feedback.querySelector('.feedback-emoji');
-    const text = feedback.querySelector('.feedback-text');
-
-    if (isCorrect) {
-        emoji.textContent = ['🎉', '⭐', '🌟', '💫', '🏆'][Math.floor(Math.random() * 5)];
-        const feedbackMessages = tArray('correctFeedback');
-        text.textContent = feedbackMessages[Math.floor(Math.random() * feedbackMessages.length)];
-    } else {
-        emoji.textContent = ['😅', '🤔', '💪'][Math.floor(Math.random() * 3)];
-        text.textContent = t('answerWas', { answer: correctAnswer });
-    }
-
+    feedback.querySelector('.feedback-emoji').textContent = isCorrect ? '✓' : '';
+    feedback.querySelector('.feedback-text').textContent = isCorrect ? '' : t('answerWas', { answer: correctAnswer });
     feedback.classList.remove('hidden');
-
-    setTimeout(() => {
-        feedback.classList.add('hidden');
-    }, 1200);
+    setTimeout(() => feedback.classList.add('hidden'), 1200);
 }
 
 // ===== End Game =====
 function endGame() {
     clearInterval(gameState.timerInterval);
+    runId++;
+    lastGame = 'main';
 
-    // Calculate stars
-    const percentage = (gameState.correctAnswers / gameState.totalQuestions) * 100;
+    // Calculate stars. Speed and timed games have no fixed length: ten right is full marks.
+    const openEnded = ['speed', 'timed'].includes(gameState.mode);
+    const percentage = Math.min(100, (gameState.correctAnswers / gameState.totalQuestions) * 100);
     let stars = 1;
     if (percentage >= 70) stars = 2;
     if (percentage >= 90) stars = 3;
@@ -4043,26 +4057,16 @@ function endGame() {
     // Show results
     showScreen('results-screen');
 
-    const titleEmoji = percentage >= 70 ? '🎉' : percentage >= 50 ? '👍' : '💪';
     const titleText = percentage >= 70 ? t('amazingJob') : percentage >= 50 ? t('goodTry') : t('keepPracticing');
-    document.getElementById('results-title').textContent = `${titleEmoji} ${titleText} ${titleEmoji}`;
+    document.getElementById('results-title').textContent = titleText;
 
-    document.getElementById('results-character').textContent = currentUser ? currentUser.avatar : '🦊';
+    document.getElementById('results-character').innerHTML = art(currentUser ? currentUser.avatar : '🦊');
     document.getElementById('final-score').textContent = gameState.score;
-    document.getElementById('correct-count').textContent = `${gameState.correctAnswers}/${gameState.totalQuestions}`;
+    document.getElementById('correct-count').textContent =
+        openEnded ? gameState.correctAnswers : `${gameState.correctAnswers}/${gameState.totalQuestions}`;
     document.getElementById('best-streak').textContent = gameState.bestStreak;
 
-    // Animate stars
-    const starsContainer = document.getElementById('stars-earned');
-    starsContainer.querySelectorAll('span').forEach((star, i) => {
-        star.classList.remove('active');
-        setTimeout(() => {
-            if (i < stars) {
-                star.classList.add('active');
-                playSound('star');
-            }
-        }, (i + 1) * 500);
-    });
+    showStars(stars);
 
     // Show prizes won
     const prizesWonDiv = document.getElementById('prizes-won');
@@ -4070,12 +4074,7 @@ function endGame() {
     document.getElementById('prizes-title').textContent = t('prizesWon');
     if (gameState.prizes.length > 0) {
         prizesWonDiv.classList.remove('hidden');
-        prizesList.innerHTML = gameState.prizes.map((prize, i) => `
-            <div class="prize-item" style="animation-delay: ${i * 0.1}s">
-                <span class="prize-item-emoji">${prize.emoji}</span>
-                <span class="prize-item-name">${getPrizeName(prize.nameKey)}</span>
-            </div>
-        `).join('');
+        prizesList.innerHTML = prizeListHtml(gameState.prizes);
     } else {
         prizesWonDiv.classList.add('hidden');
         prizesList.innerHTML = '';
@@ -4083,11 +4082,11 @@ function endGame() {
 
     // Show achievements
     const achievements = [];
-    if (gameState.correctAnswers === gameState.totalQuestions) achievements.push(`🏆 ${t('perfectScore')}`);
-    if (gameState.bestStreak >= 5) achievements.push(`🔥 ${t('hotStreak')}`);
-    if (gameState.score >= 100) achievements.push(`⭐ ${t('mathStar')}`);
-    if (gameState.lives === 5) achievements.push(`❤️ ${t('flawless')}`);
-    if (gameState.prizes.length >= 3) achievements.push(`🎁 ${t('prizeCollector')}`);
+    if (!openEnded && gameState.correctAnswers === gameState.totalQuestions) achievements.push(t('perfectScore'));
+    if (gameState.bestStreak >= 5) achievements.push(t('hotStreak'));
+    if (gameState.score >= 100) achievements.push(t('mathStar'));
+    if (gameState.lives === 5 && gameState.correctAnswers > 0 && gameState.mode !== 'timed') achievements.push(t('flawless'));
+    if (gameState.prizes.length >= 3) achievements.push(t('prizeCollector'));
 
     const achievementsDiv = document.getElementById('achievements');
     achievementsDiv.innerHTML = achievements.map(a => `<div class="achievement">${a}</div>`).join('');
@@ -4170,25 +4169,29 @@ function toggleSound() {
 
 function updateSoundToggle() {
     const btn = document.getElementById('sound-toggle');
-    btn.textContent = gameState.soundEnabled ? '🔊' : '🔇';
+    const label = gameState.soundEnabled ? t('soundOff') : t('soundOn');
     btn.classList.toggle('muted', !gameState.soundEnabled);
+    btn.setAttribute('aria-label', label);
+    btn.title = label;
 }
 
 // ===== Confetti =====
+// Paper scraps
 function launchConfetti() {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const canvas = document.getElementById('confetti-canvas');
     const ctx = canvas.getContext('2d');
     canvas.width = window.innerWidth;
     canvas.height = window.innerHeight;
 
     const pieces = [];
-    const colors = ['#ff6b6b', '#feca57', '#48dbfb', '#ff9ff3', '#54a0ff', '#5f27cd'];
+    const colors = ['#d93a26', '#0f5c6e', '#8dbb3c', '#f09aaa', '#6a2c5b', '#fffdf8'];
 
-    for (let i = 0; i < 150; i++) {
+    for (let i = 0; i < 90; i++) {
         pieces.push({
             x: Math.random() * canvas.width,
             y: Math.random() * canvas.height - canvas.height,
-            size: Math.random() * 10 + 5,
+            size: Math.random() * 4 + 8,
             color: colors[Math.floor(Math.random() * colors.length)],
             speedY: Math.random() * 3 + 2,
             speedX: Math.random() * 4 - 2,
@@ -4211,7 +4214,12 @@ function launchConfetti() {
                 ctx.rotate(piece.rotation * Math.PI / 180);
 
                 ctx.fillStyle = piece.color;
-                ctx.fillRect(-piece.size / 2, -piece.size / 2, piece.size, piece.size);
+                ctx.beginPath();
+ctx.moveTo(-piece.size, -piece.size * 0.6);
+                ctx.lineTo(piece.size * 0.8, -piece.size);
+                ctx.lineTo(piece.size, piece.size * 0.7);
+                ctx.lineTo(-piece.size * 0.7, piece.size);
+                ctx.fill();
 
                 ctx.restore();
 
@@ -4235,11 +4243,13 @@ function launchConfetti() {
 
 function updatePowerPlayerDisplay() {
     if (!currentUser) return;
-    const display = `${currentUser.avatar} ${currentUser.name}`;
+    const display = currentUser.name;
     document.getElementById('power-player-display').textContent = display;
 }
 
 function resetPowerGameState() {
+    runId++;
+    powerGameState.marks = [];
     powerGameState.score = 0;
     powerGameState.streak = 0;
     powerGameState.bestStreak = 0;
@@ -4318,12 +4328,11 @@ function generatePowerProblem() {
 }
 
 function startPowerGamePlay() {
-    document.getElementById('power-game-character').textContent = currentUser ? currentUser.avatar : '🧙‍♂️';
+    document.getElementById('power-game-character').innerHTML = art(currentUser ? currentUser.avatar : '🦊');
     updatePowerStats();
     updatePowerProgress();
 
-    // Reset timer color
-    document.getElementById('power-timer').style.color = '';
+    document.getElementById('power-timer').classList.remove('low');
 
     // Start timer
     powerGameState.timerInterval = setInterval(updatePowerTimer, 1000);
@@ -4337,23 +4346,23 @@ function startPowerGamePlay() {
 function updatePowerStats() {
     document.getElementById('power-score').textContent = powerGameState.score;
     document.getElementById('power-streak').textContent = powerGameState.streak;
-    document.getElementById('power-lives').textContent = powerGameState.lives;
+    renderLives('power-lives', powerGameState.lives);
     document.getElementById('power-timer').textContent = powerGameState.timeLeft;
 }
 
 function updatePowerProgress() {
-    const progress = (powerGameState.currentQuestion / powerGameState.totalQuestions) * 100;
-    document.getElementById('power-progress-fill').style.width = `${progress}%`;
+    renderMarks('power-', powerGameState.marks, powerGameState.totalQuestions);
     document.getElementById('power-progress-text').textContent =
         t('questionOf', { current: powerGameState.currentQuestion + 1, total: powerGameState.totalQuestions });
 }
 
 function updatePowerTimer() {
+    if (prizeIsShowing()) return;
     powerGameState.timeLeft--;
     document.getElementById('power-timer').textContent = powerGameState.timeLeft;
 
     if (powerGameState.timeLeft <= 10) {
-        document.getElementById('power-timer').style.color = '#e74c3c';
+        document.getElementById('power-timer').classList.add('low');
     }
 
     if (powerGameState.timeLeft <= 0) {
@@ -4372,20 +4381,12 @@ function renderPowerQuestion() {
     // Generate options
     const options = generatePowerOptions(problem.answer);
 
-    let html = `
-        <div class="power-problem">
-            <p class="power-question">${t('whatIs')}</p>
-            <div class="power-display">${problem.display}</div>
-            <div class="power-options">
-                ${options.map(opt => `
-                    <button class="power-option" data-answer="${opt}">${opt}</button>
-                `).join('')}
-            </div>
+    gameArea.innerHTML = `
+        ${sumHtml(`${problem.display} = ?`)}
+        <div class="quiz-options">
+            ${options.map(opt => `<button class="quiz-option power-option" data-answer="${opt}">${opt}</button>`).join('')}
         </div>
     `;
-
-    gameArea.innerHTML = html;
-
     // Add click handlers
     document.querySelectorAll('.power-option').forEach(btn => {
         btn.addEventListener('click', () => checkPowerAnswer(btn, problem.answer));
@@ -4430,6 +4431,8 @@ function checkPowerAnswer(btn, correctAnswer) {
 }
 
 function handlePowerAnswer(isCorrect, correctAnswer) {
+    powerGameState.marks.push(isCorrect);
+    renderMarks('power-', powerGameState.marks, powerGameState.totalQuestions);
     if (isCorrect) {
         powerGameState.score += 10 + powerGameState.streak;
         powerGameState.streak++;
@@ -4453,13 +4456,14 @@ function handlePowerAnswer(isCorrect, correctAnswer) {
     } else {
         powerGameState.streak = 0;
         powerGameState.lives--;
+        updatePowerStats();
 
         showPowerFeedback(false, correctAnswer);
         updatePowerSpeech(getSpeech('incorrect'));
         playSound('wrong');
 
         if (powerGameState.lives <= 0) {
-            setTimeout(() => endPowerGame(), 1500);
+            later(() => endPowerGame(), 1500);
             return;
         }
     }
@@ -4468,28 +4472,19 @@ function handlePowerAnswer(isCorrect, correctAnswer) {
     powerGameState.currentQuestion++;
 
     if (powerGameState.currentQuestion >= powerGameState.totalQuestions) {
-        setTimeout(() => endPowerGame(), 1500);
+        later(() => endPowerGame(), 1500);
     } else {
-        updatePowerProgress();
-        setTimeout(() => renderPowerQuestion(), 1500);
+        later(() => {
+            updatePowerProgress();
+            renderPowerQuestion();
+        }, 1500);
     }
 }
 
 function showPowerFeedback(isCorrect, correctAnswer = null) {
     const feedback = document.getElementById('power-feedback');
-    const emoji = feedback.querySelector('.feedback-emoji');
-    const text = feedback.querySelector('.feedback-text');
-
-    if (isCorrect) {
-        emoji.textContent = '✓';
-        text.textContent = tArray('correctFeedback')[Math.floor(Math.random() * tArray('correctFeedback').length)];
-        feedback.className = 'feedback correct';
-    } else {
-        emoji.textContent = '✗';
-        text.textContent = t('answerWas', { answer: correctAnswer });
-        feedback.className = 'feedback incorrect';
-    }
-
+    feedback.querySelector('.feedback-emoji').textContent = isCorrect ? '✓' : '';
+    feedback.querySelector('.feedback-text').textContent = isCorrect ? '' : t('answerWas', { answer: correctAnswer });
     feedback.classList.remove('hidden');
     setTimeout(() => feedback.classList.add('hidden'), 1200);
 }
@@ -4501,7 +4496,7 @@ function awardPowerPrize() {
 
     // Show prize popup
     const popup = document.getElementById('prize-popup');
-    document.getElementById('prize-emoji').textContent = prize.emoji;
+    document.getElementById('prize-emoji').innerHTML = art(prize.emoji);
     document.getElementById('prize-name').textContent = getPrizeName(prize.nameKey);
     document.getElementById('prize-points').textContent = t('bonusPoints', { points: prize.points });
     document.getElementById('prize-streak-msg').textContent = t('inARow', { count: powerGameState.streak });
@@ -4516,6 +4511,8 @@ function awardPowerPrize() {
 
 function endPowerGame() {
     clearInterval(powerGameState.timerInterval);
+    runId++;
+    lastGame = 'power';
 
     // Calculate stars
     const percentage = (powerGameState.correctAnswers / powerGameState.totalQuestions) * 100;
@@ -4552,29 +4549,16 @@ function endPowerGame() {
 
 function showPowerResults(stars, percentage) {
     // Use the existing results screen
-    let title, message;
-    if (percentage >= 90) {
-        title = `🎉 ${t('amazingJob')} 🎉`;
-        message = t('powerWizard');
-    } else if (percentage >= 70) {
-        title = `🌟 ${t('goodTry')} 🌟`;
-        message = getSpeech('correct');
-    } else {
-        title = `💪 ${t('keepPracticing')} 💪`;
-        message = getSpeech('encouragement');
-    }
+    const title = percentage >= 70 ? t('amazingJob') : percentage >= 50 ? t('goodTry') : t('keepPracticing');
 
     document.getElementById('results-title').textContent = title;
-    document.getElementById('results-character').textContent = currentUser ? currentUser.avatar : '🧙‍♂️';
+    document.getElementById('results-character').innerHTML = art(currentUser ? currentUser.avatar : '🦊');
     document.getElementById('final-score').textContent = powerGameState.score;
     document.getElementById('correct-count').textContent = `${powerGameState.correctAnswers}/${powerGameState.totalQuestions}`;
     document.getElementById('best-streak').textContent = powerGameState.bestStreak;
 
     // Stars
-    const starsContainer = document.getElementById('stars-earned');
-    starsContainer.innerHTML = Array(3).fill('').map((_, i) =>
-        `<span class="${i < stars ? 'star-active' : 'star-inactive'}">⭐</span>`
-    ).join('');
+    showStars(stars);
 
     // Prizes
     const prizesWon = document.getElementById('prizes-won');
@@ -4582,12 +4566,7 @@ function showPowerResults(stars, percentage) {
 
     if (powerGameState.prizes.length > 0) {
         prizesWon.classList.remove('hidden');
-        prizesList.innerHTML = powerGameState.prizes.map(prize => `
-            <div class="prize-item">
-                <span class="prize-item-emoji">${prize.emoji}</span>
-                <span class="prize-item-name">${getPrizeName(prize.nameKey)}</span>
-            </div>
-        `).join('');
+        prizesList.innerHTML = prizeListHtml(powerGameState.prizes);
     } else {
         prizesWon.classList.add('hidden');
     }
@@ -4597,29 +4576,16 @@ function showPowerResults(stars, percentage) {
     let achievementHTML = '';
 
     if (percentage === 100) {
-        achievementHTML += `<div class="achievement">🏆 ${t('perfectScore')}</div>`;
+        achievementHTML += `<div class="achievement">${t('perfectScore')}</div>`;
     }
     if (powerGameState.bestStreak >= 5) {
-        achievementHTML += `<div class="achievement">🔥 ${t('hotStreak')}</div>`;
+        achievementHTML += `<div class="achievement">${t('hotStreak')}</div>`;
     }
     if (powerGameState.prizes.length >= 3) {
-        achievementHTML += `<div class="achievement">🎁 ${t('prizeCollector')}</div>`;
+        achievementHTML += `<div class="achievement">${t('prizeCollector')}</div>`;
     }
 
     achievements.innerHTML = achievementHTML;
-
-    // Update button actions for power game
-    document.getElementById('play-again-btn').onclick = () => {
-        startPowerGame(powerGameState.difficulty);
-    };
-    document.getElementById('change-mode-btn').onclick = () => {
-        showScreen('power-screen');
-        document.querySelectorAll('.power-tab').forEach(tab => tab.classList.remove('active'));
-        document.querySelector('.power-tab[data-tab="play"]').classList.add('active');
-        document.querySelectorAll('.power-section').forEach(sec => sec.classList.remove('active'));
-        document.getElementById('power-play-section').classList.add('active');
-    };
-    document.getElementById('home-btn').onclick = () => showScreen('welcome-screen');
 
     showScreen('results-screen');
 
